@@ -24,7 +24,7 @@
 ## 출처
 
 - 설명: 아래 기관의 자료와 맞춰 보며 새로 썼어요. NASA, 한국천문연구원 천문우주지식정보, 우주항공청·한국항공우주연구원 발표, 기상청, 국가유산청, 미국 지질조사국(USGS), 미국 해양대기청(NOAA)·국립기상청(NWS)
-- 힘과 물질: NASA, 미국 에너지정보청(EIA), 미국 에너지부, 미국 해양대기청(NOAA), 경기도 소방재난본부 감전 예방 수칙
+- 힘과 물질: NASA, 미국 에너지정보청(EIA), 미국 에너지부, 미국 해양대기청(NOAA), 미국 기상청(NWS), 미국 국립표준기술연구소(NIST), 미국 국립공원관리청(NPS), 미국화학회(ACS), 스미스소니언 항공우주박물관, 미국 의회도서관, 엑스플로라토리움, 사이언스 월드, 경기도 소방재난본부 감전 예방 수칙
 - 행성의 크기와 도는 시간: NASA 행성 자료표(Planetary Fact Sheet)
 - 행성의 자리: NASA 제트추진연구소(JPL)의 행성 궤도 근사 요소. 행성마다 끌어당기는 힘과 하루 길이, 기온: NASA 행성 자료표
 - 별자리의 별 자리와 밝기: d3-celestial (BSD-3-Clause, © 2015 Olaf Frohn)
@@ -138,4 +138,16 @@
   - 무게중심: [원본](https://commons.wikimedia.org/wiki/File:Rock_balancing_%28Counter_Balance%29.jpg), Leandro Inocencio, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
   - 전자석: [원본](https://commons.wikimedia.org/wiki/File:Industrial_lifting_magnet.jpg), 고철을 옮기는 전자석, Cyril Methodius Jansky, 공개 자료
   - 부력: [원본](https://commons.wikimedia.org/wiki/File:Dead_sea_newspaper.jpg), 사해에 떠 있는 사람, Pete, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 관성: [원본](https://commons.wikimedia.org/wiki/File:Seatbelt.jpg), 자동차 안전띠, Gerdbrendel, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 지레: [원본](https://commons.wikimedia.org/wiki/File:Seesaw.jpg), 시소, Mohylek, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 기름과 물: [원본](https://commons.wikimedia.org/wiki/File:Water_and_oil.jpg), Victor Blacus, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 메아리: [원본](https://commons.wikimedia.org/wiki/File:Ulsanbawi.jpg), 설악산 울산바위, Jkp008, 공개 자료
+  - 배: [원본](https://commons.wikimedia.org/wiki/File:Allure_of_the_Seas_%28ship%2C_2009%29_001.jpg), Jorge in Brazil, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
+  - 스위치: [원본](https://commons.wikimedia.org/wiki/File:Lichtschalter.jpg), Kirschblut, 공개 자료
+  - 온도계: [원본](https://commons.wikimedia.org/wiki/File:Thermometer.jpg), M.Minderhoud, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 자석: [원본](https://commons.wikimedia.org/wiki/File:Bar_magnet.jpg), Aney, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 전구: [원본](https://commons.wikimedia.org/wiki/File:Light_bulb.jpg), Leon Brooks, 공개 자료
+  - 전기: [원본](https://commons.wikimedia.org/wiki/File:Electricity_pylon.jpg), 송전탑, Arnoldius, [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
+  - 콘센트: [원본](https://commons.wikimedia.org/wiki/File:Steckdose.jpg), 독일 콘센트, Bran, 공개 자료
+  - 빛: [원본](https://commons.wikimedia.org/wiki/File:Sunbeams_in_forest.jpg), 숲에 비친 햇빛, Edward Dalmulder, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
 - 목소리: 이 기기의 한국어 음성
