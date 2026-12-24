@@ -148,7 +148,7 @@ h2{font-size:17px;margin:4px 0 0}
 .medal *{pointer-events:none}.bdg span{word-break:keep-all}
 .bsets{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}
 .bsets button{position:relative;display:grid;grid-template-columns:50px minmax(0,1fr);gap:2px 9px;align-items:center;text-align:left;padding:10px;border-radius:18px;background:#fff;border:2.5px solid var(--line);box-shadow:0 3px 0 var(--line)}
-.bgrp{display:flex;justify-content:safe center;gap:calc(8*var(--px));overflow-x:auto;scrollbar-width:none;padding:2px 0}.bgrp button{flex:none;min-height:calc(44*var(--px));padding:0 max(calc(13*var(--px)),calc(16*var(--u)));border-radius:999px;background:#fff;border:calc(1.5*var(--px)) solid var(--line);font-weight:800;font-size:max(calc(14*var(--px)),calc(16*var(--u)));white-space:nowrap}.bgrp .on{background:var(--acc);border-color:var(--acc);color:#fff}
+.bgrp{display:flex;flex-wrap:wrap;justify-content:safe center;gap:calc(8*var(--px));overflow-x:auto;scrollbar-width:none;padding:2px 0}.bgrp button{flex:none;min-height:calc(44*var(--px));padding:0 max(calc(13*var(--px)),calc(16*var(--u)));border-radius:999px;background:#fff;border:calc(1.5*var(--px)) solid var(--line);font-weight:800;font-size:max(calc(14*var(--px)),calc(16*var(--u)));white-space:nowrap}.bgrp .on{background:var(--acc);border-color:var(--acc);color:#fff}
 .bsets:not(.one) button:first-child,.bsets .bar8{grid-column:1/-1}.bsets .bar8{display:block;margin-top:5px}.bsets .bar8 i{display:block}
 .bsets .pic{grid-row:1/3;width:50px;height:44px;display:grid;place-items:center}.bsets .pic svg{width:100%;height:100%;pointer-events:none}
 .bsets b{font-size:15px;word-break:keep-all;line-height:1.15;align-self:end}.bsets small{font-size:13px;font-weight:700;color:var(--muted);align-self:start}.bsets .new-tag{right:auto;left:5px;top:5px;font-style:normal}@keyframes gbar{from{width:100%}to{width:0}}
@@ -442,6 +442,7 @@ html body header.sh .chip:not(.ori):not(.orientbtn):not(.hd-ori),html body heade
 .th{width:calc(38*var(--px));height:calc(38*var(--px));border-radius:calc(11*var(--px));flex:none}
 .e.hm2{display:grid;grid-template-columns:1fr 1.85fr;gap:calc(16*var(--px))}.hr3{display:flex;flex-direction:column;gap:calc(11*var(--px));min-width:0}
 .hp{color:#fff;font:inherit;gap:calc(18*var(--px))}.stage.hp>svg,.stage.hp>.emo{height:auto;width:min(72%,calc(250*var(--px)));flex:none}.hp span{display:flex;flex-direction:column;align-items:center;gap:calc(5*var(--px))}.hp b{font-size:calc(29*var(--px));line-height:1.2;word-break:keep-all}.e .hp small{color:#D5DBFF}.e .day.hp,.e .day.hp small{color:#143A52}.hp em{font-style:normal;margin-top:calc(9*var(--px));background:#FFD54A;color:#2B2250;border-radius:99px;font-weight:900;font-size:calc(19*var(--px));padding:calc(12*var(--px)) calc(22*var(--px));white-space:nowrap}
+.fld{display:flex;gap:calc(8*var(--px));flex:none}.fld button{flex:1;min-width:0;display:flex;align-items:center;justify-content:center;gap:calc(7*var(--px));min-height:calc(54*var(--px));background:#fff;border:2.5px solid #C6CEE8;border-radius:calc(17*var(--px));font-weight:800;font-size:calc(18*var(--px));color:var(--acc);padding:3px calc(6*var(--px));word-break:keep-all;line-height:1.15}.fld .pic{width:calc(34*var(--px));height:calc(34*var(--px));flex:none}.fld .on{background:var(--acc);border-color:var(--acc);color:#fff}.fld.many button{flex-direction:column;gap:2px;font-size:calc(16*var(--px));min-height:calc(74*var(--px))}
 .tpc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:calc(11*var(--px));flex:1.3}.tpc button{background:#fff;border:2.5px solid #C6CEE8;border-radius:calc(20*var(--px));overflow:hidden;display:flex;flex-direction:column;align-items:stretch;padding-bottom:calc(8*var(--px));min-width:0}.tpc .art{flex:1;min-height:calc(96*var(--px));height:0;margin-bottom:calc(7*var(--px))}.tpc b{font-size:calc(19*var(--px));word-break:keep-all;line-height:1.25}.tpc .art>*{max-height:100%}
 .hr3 .pl{flex:1;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:minmax(calc(58*var(--px)),1fr);gap:calc(9*var(--px))}.hr3 .pl button{border-radius:calc(18*var(--px));padding:calc(5*var(--px)) calc(11*var(--px));gap:calc(10*var(--px));min-width:0}.hr3 .ic{width:calc(44*var(--px));height:calc(44*var(--px));border-radius:calc(14*var(--px));font-size:calc(22*var(--px))}.hr3 .pl strong{font-size:calc(18*var(--px));word-break:keep-all;line-height:1.2}.hr3 .pl small{font-size:calc(13.5*var(--px))}.hr3 .pl button:last-child:nth-child(3n+1){grid-column:1/-1;justify-content:center}
 .gm{grid-template-columns:1.12fr 1fr}.qa{display:flex;align-items:center;gap:calc(12*var(--px));flex:none}.qa .ask2{flex:1;font-size:calc(24*var(--px))}.spk2{width:calc(56*var(--px));height:calc(56*var(--px));border-radius:50%;background:var(--a);color:#fff;display:grid;place-items:center;font-size:calc(24*var(--px));flex:none}
@@ -567,6 +568,8 @@ html body .st-g{flex:1!important;grid-template-columns:repeat(9,minmax(0,1fr))!i
 html body .st-b{padding-bottom:3px!important}html body .st-b>button:not([hidden]){height:44px!important;font-size:17px!important;border-radius:14px!important;box-shadow:0 3px 0 #0003!important}html body .st-b>button.w{flex-basis:110px!important;font-size:16px!important;border-width:2px!important;box-shadow:none!important}html body .st-w{gap:10px!important}html body .st-l{grid-auto-rows:minmax(74px,auto)!important;gap:6px!important}html body .st-l>button{padding:3px 9px!important;border-width:1.5px!important;border-radius:12px!important}html body .st-l em{font-size:12px!important}html body .st-l b{font-size:14.5px!important}html body .st-l i{font-size:13px!important}html body .st-d{gap:5px!important;padding:8px 10px!important;border-radius:14px!important}html body .st-d>span{font-size:12px!important;padding:2px 9px!important}html body .st-d h3{font-size:16px!important}html body .st-d>div{min-height:0!important;padding:5px!important;font-size:23px!important;border-radius:12px!important}html body .st-d p{font-size:13px!important;line-height:1.4!important}html body .st-o{width:58px!important;height:58px!important;font-size:32px!important}html body .st-j{font-size:12px!important}html body .st-j b{font-size:30px!important}html body .st-d svg{width:46px!important;margin:-5px!important}html body .st-d img{width:42px!important;height:42px!important}}
 :root{--sta:#223272;--stl:#DBDFF0;--stb:#FBFAF7}
 
+@media(max-width:699px),(orientation:portrait){.fld{gap:calc(6*var(--px))}.fld button{min-height:calc(48*var(--px));font-size:calc(17*var(--px))}.fld.many{gap:calc(4*var(--px))}.fld.many button{font-size:calc(13.5*var(--px));min-height:calc(64*var(--px));padding:3px 1px}.fld .pic{width:calc(28*var(--px));height:calc(28*var(--px))}}
+@media(orientation:landscape) and (max-height:560px){.fld button,.fld.many button{flex-direction:row;min-height:calc(38*var(--px));font-size:calc(15*var(--px));padding:0 4px}.fld .pic{width:calc(22*var(--px));height:calc(22*var(--px))}}
 </style>
 </head>
 <body>
@@ -574,7 +577,7 @@ html body .st-b{padding-bottom:3px!important}html body .st-b>button:not([hidden]
 <div id="toast" role="status" hidden></div>
 <script>
 'use strict';
-const VERSION = 'v26.12.24.18.35';
+const VERSION = 'v26.12.24.19.09';
 // 씨앗이 같으면 같은 차례
 function seeded(seed) {
   let h = 1779033703 ^ String(seed).length;
@@ -780,7 +783,7 @@ function drawFriend(rnd = Math.random) {
 }
 
 /* ========== 과학 자료 ==========
-   # 주제, 그다음 줄마다: 이름|만나기|알아보기|박사 되기|쉬운 설명|어려운 설명. 앞 네 주제는 우주, 뒤 네 주제는 날씨와 지구.
+   # 주제, 그다음 줄마다: 이름|만나기|알아보기|박사 되기|쉬운 설명|어려운 설명. 주제를 분야로 묶는 것은 FIELDS예요.
    글은 새로 썼고, 숫자와 사실은 SRC에 적은 기관 자료와 맞춰 봤어요. 이름이 기록 열쇠라서 바꾸지 않아요 */
 const CARDS_ = `#1 태양계
 해|해는 스스로 빛나는 커다란 별이에요. 낮이 환하고 따뜻한 건 해 덕분이에요.|해는 뜨거운 기체로 된 공이에요. 지구에서 가장 가까운 별이라서 다른 별보다 훨씬 크고 밝게 보여요. 눈이 다칠 수 있으니 맨눈으로 바로 보면 안 돼요.|지름은 약 139만 킬로미터로 지구의 109배쯤이에요. 해에서 나온 빛은 8분 20초쯤 뒤에 지구에 닿아요.|스스로 빛나서 낮을 환하게 해 주는 별|빛이 지구까지 오는 데 8분 20초쯤 걸리는 별
@@ -871,7 +874,7 @@ const CARDS_ = `#1 태양계
 그림자|빛이 물체에 막혀서 어두워진 곳이에요.|해가 높이 뜨면 짧아지고, 낮게 뜨면 길어져요. 늘 해의 반대쪽에 생겨요.|옛사람들은 이것의 자리를 보고 시각을 알았어요. 조선 시대 해시계 앙부일구가 그렇게 만든 거예요.|빛이 막혀서 어두워진 곳|해시계가 시각을 알려 줄 때 쓰는 것
 오로라|밤하늘에서 커튼처럼 일렁이는 빛이에요.|북극과 남극 가까운 곳에서 볼 수 있어요. 초록빛이 많아요.|해에서 날아온 알갱이가 지구 공기와 부딪혀 빛나는 거예요. 목성과 토성에도 생겨요.|북극 가까운 밤하늘에서 커튼처럼 일렁이는 빛|해에서 온 알갱이가 공기와 부딪혀 나는 빛
 #7 땅속과 화산
-지각|우리가 딛고 선 지구의 가장 바깥 껍데기예요. 단단한 돌로 되어 있어요.|지구를 달걀이라고 하면 껍데기만큼 얇아요. 바다 밑은 땅보다 더 얇아요.|땅은 30~50킬로미터쯤, 바다 밑은 5~10킬로미터쯤 돼요. 사람이 가장 깊이 뚫은 구멍은 12킬로미터쯤이에요.|우리가 딛고 선 지구의 껍데기|바다 밑에서 더 얇아지는 지구의 층
+지각|우리가 딛고 선 지구의 가장 바깥 껍데기예요. 단단한 돌로 되어 있어요.|지구를 달걀이라고 하면 껍데기만큼 얇아요. 바다 밑은 땅보다 더 얇아요.|땅은 30~50킬로미터쯤, 바다 밑은 5~7킬로미터쯤 돼요. 사람이 가장 깊이 뚫은 구멍은 12킬로미터쯤이에요.|우리가 딛고 선 지구의 껍데기|바다 밑에서 더 얇아지는 지구의 층
 맨틀|지각 아래에 있는 두꺼운 층이에요. 지구에서 가장 큰 자리를 차지해요.|뜨거운 돌로 되어 있어요. 단단하지만 아주 오랜 시간에 걸쳐 천천히 움직여요.|두께가 2900킬로미터쯤이에요. 지구 부피의 84퍼센트쯤을 차지해요.|지각 바로 아래에 있는 두꺼운 층|지구에서 가장 큰 자리를 차지하는 층
 외핵|맨틀 아래에 있는, 쇠가 녹아 있는 층이에요.|지구 속에서 물처럼 흐르는 층이에요. 주로 철과 니켈로 되어 있어요.|두께가 2200킬로미터쯤이에요. 녹은 쇠가 움직이면서 지구를 커다란 자석으로 만들어요.|쇠가 녹아서 흐르는 층|지구를 커다란 자석으로 만드는 층
 내핵|지구 한가운데에 있는 단단한 쇠공이에요.|무척 뜨겁지만 사방에서 아주 세게 눌러서 녹지 않고 단단해요.|온도가 5000도를 넘어요. 해의 겉과 비슷할 만큼 뜨거워요.|지구 한가운데에 있는 단단한 쇠공|뜨겁지만 세게 눌려서 녹지 않는 층
@@ -891,7 +894,7 @@ const CARDS_ = `#1 태양계
 파도|바닷물이 출렁이는 거예요. 거의 바람이 만들어요.|바람이 세고 오래 불수록 커져요. 물결은 앞으로 가지만 물은 그 자리에서 빙글빙글 돌아요.|바닷가에 가까워지면 얕은 바닥에 걸려 느려지고 높아지다가 부서져요.|바람이 불어 바닷물이 출렁이는 것|바닷가에 오면 높아지다가 부서지는 것
 밀물|바닷물이 땅 쪽으로 들어오는 거예요.|물이 차오르면 갯벌이 잠겨요. 물이 들어오기 시작하면 얼른 밖으로 나와요.|주로 달이 바닷물을 끌어당겨서 생겨요. 바닷물이 가장 높이 찼을 때를 만조라고 해요.|바닷물이 땅 쪽으로 들어오는 것|만조가 될 때까지 이어지는 바닷물의 움직임
 썰물|바닷물이 바다 쪽으로 빠져나가는 거예요.|물이 빠지면 갯벌이 드러나요. 우리나라 서해는 물이 빠지는 폭이 커요.|바닷물이 가장 낮아졌을 때를 간조라고 해요. 만조와 간조는 하루에 두 번쯤씩 와요.|바닷물이 바다 쪽으로 빠져나가는 것|간조가 될 때까지 이어지는 바닷물의 움직임
-갯벌|썰물 때 드러나는 넓고 질퍽한 땅이에요.|게, 조개, 낙지가 살고 철새가 쉬어 가요. 더러운 것을 걸러 바다를 깨끗하게 해 줘요.|서천, 고창, 신안, 보성·순천의 갯벌은 2021년에 유네스코 세계유산이 됐어요.|썰물 때 드러나는 질퍽한 땅|게와 조개가 살고 철새가 쉬어 가는 곳
+갯벌|썰물 때 드러나는 넓고 질퍽한 땅이에요.|게, 조개, 낙지가 살고 철새가 쉬어 가요. 더러운 것을 걸러 바다를 깨끗하게 해 줘요.|‘한국의 갯벌’은 2021년에 유네스코 세계유산이 됐어요. 2026년에는 서산, 무안, 여수, 고흥의 갯벌도 새로 들어갔어요.|썰물 때 드러나는 질퍽한 땅|게와 조개가 살고 철새가 쉬어 가는 곳
 물의 여행|물이 바다와 하늘과 땅을 돌고 도는 거예요.|햇볕을 받은 물이 수증기가 되어 올라가고, 구름이 됐다가 비로 내려 다시 바다로 가요.|‘물의 순환’이라고 해요. 지금 마시는 물도 먼 옛날부터 돌고 돈 물이에요.|물이 바다와 하늘과 땅을 돌고 도는 것|수증기, 구름, 비로 바뀌며 이어지는 것
 얼음|물이 차가워져서 단단해진 거예요. 0도에서 얼어요.|물보다 가벼워서 물에 떠요. 물이 얼면 부피가 조금 커져요.|얼음이 위에 떠서 이불처럼 덮어 주기 때문에, 겨울에도 호수 속 물고기가 살 수 있어요.|물이 0도에서 단단해진 것|물이 얼어 부피가 커진 것
 수증기|물이 눈에 보이지 않는 기체가 된 거예요.|젖은 빨래가 마르는 건 물이 수증기가 되어 날아가기 때문이에요.|주전자 위의 하얀 김은 수증기가 식어 다시 작은 물방울이 된 거예요. 진짜 수증기는 눈에 보이지 않아요.|물이 눈에 보이지 않는 기체가 된 것|젖은 빨래가 마를 때 날아가는 것
@@ -903,16 +906,16 @@ const CARDS_ = `#1 태양계
 // 별자리: 별 [가로, 세로, 밝기(등급), 색, 숫자 자리], 잇는 선. 별의 자리는 d3-celestial(BSD-3) 자료
 const CON = {"북극성":{"s":[[45.7,13.0,1.97,"#fff",1.0,-6.4],[40.4,28.3,4.35,"#fff",6.1,2.1],[38.3,47.0,4.21,"#fff",6.5,0.7],[47.0,65.3,4.29,"#fff",-4.4,-4.7],[38.7,73.0,4.95,"#fff",-5.3,3.7],[54.5,89.0,3,"#fff",0.5,6.5],[61.7,78.2,2.07,"#fff",6.4,1.3]],"l":[[0,1],[1,2],[2,3],[3,4],[4,5],[5,6],[6,3]]},"북두칠성":{"s":[[82.4,32.8,1.81,"#fff",3.0,-5.8],[88.0,48.4,2.34,"#fff",6.4,1.1],[67.2,61.1,2.41,"#fff",3.9,5.2],[57.1,51.6,3.32,"#fff",-4.5,4.7],[40.6,54.2,1.76,"#fff",-0.5,-6.5],[27.3,55.2,2.23,"#fff",-6.4,-0.9],[12.0,69.2,1.85,"#fff",-5.7,3.1]],"l":[[0,1],[1,2],[2,3],[3,0],[3,4],[4,5],[5,6]]},"카시오페이아자리":{"s":[[12.0,27.6,3.35,"#fff",-5.3,3.8],[29.0,51.4,2.66,"#fff",0.6,6.5],[51.0,49.5,2.15,"#fff",-0.6,-6.5],[64.8,74.4,2.24,"#fff",5.7,-3.2],[88.0,55.4,2.28,"#fff",-4.1,-5.0]],"l":[[0,1],[1,2],[2,3],[3,4]]},"오리온자리":{"s":[[49.7,13.0,3.39,"#fff",0.3,-6.5],[30.4,22.8,0.45,"#FFB08A",-5.5,-3.5],[44.3,59.0,1.74,"#fff",-5.3,3.8],[37.6,89.0,2.07,"#fff",-2.8,5.9],[69.6,83.3,0.18,"#BFD4FF",4.4,4.8],[52.8,52.7,2.25,"#fff",5.5,-3.5],[59.4,26.9,1.64,"#fff",5.4,-3.7],[48.7,56.1,1.69,"#fff",-3.6,-5.4]],"l":[[0,1],[0,6],[1,2],[2,3],[3,4],[4,5],[5,6],[2,7],[7,5],[1,6]]},"큰개자리":{"s":[[88.0,21.7,1.98,"#fff",1.6,-6.3],[59.0,14.2,-1.44,"#E3EDFF",-1.6,6.3],[36.3,53.0,3.02,"#fff",-5.9,-2.6],[30.1,67.1,1.83,"#fff",5.9,2.6],[12.0,83.8,2.45,"#fff",-5.5,3.4],[42.2,80.8,1.5,"#fff",4.9,-4.3],[87.4,87.8,3.02,"#fff",1.0,-6.4]],"l":[[0,1],[1,2],[2,3],[3,4],[3,5],[5,6]]},"쌍둥이자리":{"s":[[88.0,57.0,2.87,"#fff",2.8,-5.9],[67.8,47.3,3.06,"#fff",-2.8,5.9],[22.7,19.2,1.58,"#fff",-5.3,-3.7],[12.0,34.3,1.16,"#FFD9A8",5.3,3.7],[34.0,60.3,3.5,"#fff",5.0,-4.2],[75.1,82.8,1.93,"#fff",5.8,2.9]],"l":[[0,1],[1,2],[2,3],[3,4],[4,5]]},"황소자리":{"s":[[12.0,48.3,2.97,"#fff",6.0,2.6],[59.5,65.3,0.87,"#FFB27A",-6.5,0.4],[65.3,67.3,3.4,"#fff",0.3,6.5],[72.3,68.0,3.65,"#fff",6.2,2.0],[65.1,56.5,3.53,"#fff",0.6,-6.5],[22.6,24.3,1.65,"#fff",-6.0,-2.6],[88.0,77.7,3.41,"#fff",5.6,3.3]],"l":[[0,1],[1,2],[2,3],[3,4],[4,5],[3,6]]},"사자자리":{"s":[[88.0,38.1,2.97,"#fff",6.5,0.1],[83.5,32.5,3.88,"#fff",1.5,-6.3],[69.7,39.9,3.43,"#fff",-1.8,-6.2],[67.9,49.2,2.01,"#fff",6.4,1.2],[75.9,57.0,3.48,"#fff",4.6,4.6],[75.6,69.5,1.36,"#fff",1.7,6.3],[34.2,60.0,3.33,"#fff",-4.1,5.0],[12.0,60.5,2.14,"#fff",-6.3,1.4],[35.1,46.7,2.56,"#fff",-4.6,-4.6]],"l":[[0,1],[1,2],[2,3],[3,4],[4,5],[5,6],[6,7],[7,8],[8,3]]},"목동자리":{"s":[[81.5,89.0,2.68,"#fff",5.6,3.3],[63.9,87.2,-0.05,"#FFC489",-0.7,6.5],[50.3,48.5,3.57,"#fff",-4.9,-4.3],[49.9,20.9,3.04,"#fff",2.4,-6.0],[29.9,13.0,3.49,"#fff",-2.8,-5.8],[18.5,36.9,3.46,"#fff",5.9,2.8],[40.2,59.9,2.35,"#fff",4.9,4.3]],"l":[[0,1],[1,2],[2,3],[3,4],[4,5],[5,6],[6,1]]},"거문고자리":{"s":[[77.6,13.0,0.03,"#D5E3FF",-4.1,-5.1],[58.8,28.1,4.34,"#fff",4.1,5.1],[34.7,36.9,4.22,"#fff",2.2,6.1],[22.4,89.0,3.25,"#fff",2.1,6.1],[45.6,80.9,3.52,"#fff",-2.1,-6.1]],"l":[[0,1],[1,2],[2,3],[3,4],[4,1]]},"독수리자리":{"s":[[41.5,32.3,2.72,"#fff",2.1,-6.1],[36.2,40.4,0.76,"#fff",5.5,3.5],[30.9,51.8,3.71,"#fff",5.9,2.7],[65.6,67.2,3.36,"#fff",2.6,-5.9],[88.0,16.5,2.99,"#fff",-2.1,-6.2],[12.0,85.5,3.24,"#fff",5.7,3.2]],"l":[[0,1],[1,2],[1,3],[3,4],[3,5]]},"백조자리":{"s":[[38.1,22.5,1.25,"#E3EDFF",-3.4,-5.5],[49.5,40.0,2.23,"#fff",5.4,-3.5],[67.3,57.0,3.89,"#fff",4.5,-4.7],[88.0,79.6,3.05,"#fff",4.8,-4.4],[12.0,71.4,3.21,"#fff",3.0,5.8],[32.5,60.6,2.48,"#fff",-3.0,-5.8],[72.0,22.4,2.86,"#fff",-4.0,-5.1]],"l":[[0,1],[1,2],[2,3],[4,5],[5,1],[1,6]]},"전갈자리":{"s":[[83.4,13.0,2.56,"#fff",1.0,-6.4],[86.4,22.6,2.29,"#fff",5.7,-3.1],[86.4,34.1,2.89,"#fff",5.5,3.5],[64.0,33.5,1.06,"#FF9A7A",-0.2,6.5],[49.1,58.8,2.29,"#fff",-6.5,-0.5],[48.1,70.9,3,"#fff",6.5,0.5],[36.2,88.3,3.32,"#fff",2.5,6.0],[21.2,89.0,1.86,"#fff",-2.5,6.0],[13.6,80.6,2.99,"#fff",-6.4,1.0],[21.1,69.6,1.62,"#fff",-4.5,-4.7]],"l":[[0,1],[1,2],[1,3],[3,4],[4,5],[5,6],[6,7],[7,8],[8,9]]}};
 // 사진: 이름 → [찍은 사람, 이용 조건]. 파일은 photo/이름.webp. CUT은 배경을 뺀 사진
-const PHOTOS = {"달":["Gregory H. Revera","CC BY-SA 3.0"],"수성":["NASA/JHUAPL/ASU","공개 자료"],"금성":["NASA","공개 자료"],"지구":["NASA, 아폴로 17호","공개 자료"],"화성":["ESA & MPS OSIRIS Team","CC BY-SA 3.0 IGO"],"목성":["NASA, ESA, A. Simon","공개 자료"],"토성":["NASA/JPL/Space Science Institute","공개 자료"],"천왕성":["NASA/JPL-Caltech","공개 자료"],"해왕성":["NASA","공개 자료"],"명왕성":["NASA/JHUAPL/SwRI","공개 자료"],"소행성":["베누, NASA/Goddard/애리조나 대학교","공개 자료"],"혜성":["Philipp Salzgeber","CC BY-SA 2.0"],"달의 바다":["고요의 바다, NASA/LRO","공개 자료"],"달 구덩이":["티코, NASA/LRO","공개 자료"],"월식":["Alfredo Garcia Jr","CC BY-SA 2.0"],"일식":["Luc Viatour","CC BY-SA 3.0"],"은하수":["Steve Jurvetson","CC BY 2.0"],"별똥별":["Navicore","CC BY 3.0"],"로켓":["새턴 5호, NASA","공개 자료"],"인공위성":["GPS 위성 상상도, NASA","공개 자료"],"우주정거장":["NASA/Crew of STS-132","공개 자료"],"아폴로 11호":["달 착륙선 이글, NASA","공개 자료"],"화성 탐사차":["큐리오시티, NASA/JPL-Caltech/MSSS","공개 자료"],"우주 망원경":["제임스 웹 모형 그림, NASA","공개 자료"],"보이저 1호":["모형 그림, NASA","공개 자료"],"블랙홀":["M87 블랙홀, EHT 공동 연구단","CC BY 4.0"],"구름":["Tiago Fioreze","CC BY-SA 3.0"],"새털구름":["PiccoloNamek","CC BY-SA 3.0"],"양떼구름":["위키미디어 공용","CC BY-SA 3.0"],"뭉게구름":["PiccoloNamek","CC BY-SA 3.0"],"소나기구름":["위키미디어 공용","CC BY-SA 3.0"],"비구름":["위키미디어 공용","CC BY-SA 3.0"],"안개구름":["위키미디어 공용","CC BY-SA 3.0"],"햇무리구름":["Hush","CC BY-SA 4.0"],"비":["Tomasz Sienicki","CC BY 3.0"],"눈":["Alexey Kljatov","CC BY-SA 4.0"],"우박":["NOAA/NSSL","공개 자료"],"안개":["Alex Polezhaev","CC BY 2.0"],"이슬과 서리":["Luc Viatour","CC BY-SA 2.5"],"무지개":["Eric Rolph","CC BY-SA 2.5"],"번개와 천둥":["Mircea Madau","공개 자료"],"바람":["sinanaydinnet","CC BY-SA 4.0"],"태풍":["2013년 태풍 하이옌, NASA","공개 자료"],"계절":["Predavatel","CC BY-SA 3.0"],"여름":["Bruce Fritz, USDA","공개 자료"],"가을":["내장산, IloveU4ever","CC BY-SA 3.0"],"동지":["팥죽, wizdata","CC0"],"노을":["Alvesgaspar","CC BY-SA 3.0"],"그림자":["해시계 앙부일구, Bernat","CC BY-SA 2.0"],"오로라":["미국 공군 Joshua Strang","공개 자료"],"화산":["미국 오거스틴 화산, Cyrus Read, USGS","공개 자료"],"마그마와 용암":["J. D. Griggs, USGS","공개 자료"],"온천":["미국 옐로스톤, Jim Peaco, NPS","공개 자료"],"현무암":["USGS","공개 자료"],"화강암":["위키미디어 공용","CC BY-SA 2.0"],"퇴적암":["미국 유타, Matt Affolter","CC BY-SA 3.0"],"공룡":["티라노사우루스 화석 ‘수’, Connie Ma","CC BY-SA 2.0"],"석회동굴":["Tylerstar23","CC BY-SA 3.0"],"주상절리":["북아일랜드 자이언츠 코즈웨이, Chmee2","CC BY 3.0"],"파도":["Shalom Jacobovitz","CC BY-SA 3.0"],"썰물":["Jon Sullivan","공개 자료"],"얼음":["Takkk","CC BY-SA 3.0"],"수증기":["GRAN","CC BY 3.0"],"강":["Steve Hillebrand, USFWS","공개 자료"],"빙하":["아르헨티나 페리토 모레노 빙하, Luca Galuzzi","CC BY-SA 2.5"],"깊은 바다":["혹등아귀 그림, 위키미디어 공용","공개 자료"],"바다":["Ignacio1800","CC BY-SA 3.0"],"별":["좀생이별, NASA, ESA, AURA/Caltech","공개 자료"],"아르테미스 2호":["NASA","공개 자료"],"누리호":["한국항공우주연구원","공공누리 제1유형"],"다누리":["상상도, 과학기술정보통신부","공공누리 제1유형"],"우주복":["미국 우주복 EMU, Chrismofer","CC BY 4.0"],"낮과 밤":["Dominic Alves","CC BY 2.0"],"춘분과 추분":["NASA","공개 자료"],"봄":["안산, Ken Eckert","CC BY-SA 4.0"],"겨울":["경복궁, 국가유산청","공공누리 제1유형"],"파란 하늘":["Gipabi85","CC0"],"화석":["Amir Ali Iranshahi 3","CC0"],"지진":["hanonimas","CC BY-SA 3.0"],"밀물":["Bill Harrison","CC BY-SA 2.0"]}, CUT = '수성 금성 지구 화성 목성 토성 천왕성 해왕성 달'.split(' ');
+const PHOTOS = {"달":["Gregory H. Revera","CC BY-SA 3.0"],"수성":["NASA/JHUAPL/ASU","공개 자료"],"금성":["NASA","공개 자료"],"지구":["NASA, 아폴로 17호","공개 자료"],"화성":["ESA & MPS OSIRIS Team","CC BY-SA 3.0 IGO"],"목성":["NASA, ESA, A. Simon","공개 자료"],"토성":["NASA/JPL/Space Science Institute","공개 자료"],"천왕성":["NASA/JPL-Caltech","공개 자료"],"해왕성":["NASA","공개 자료"],"명왕성":["NASA/JHUAPL/SwRI","공개 자료"],"소행성":["베누, NASA/Goddard/애리조나 대학교","공개 자료"],"혜성":["Philipp Salzgeber","CC BY-SA 2.0"],"달의 바다":["고요의 바다, NASA/LRO","공개 자료"],"달 구덩이":["티코, NASA/LRO","공개 자료"],"월식":["Alfredo Garcia Jr","CC BY-SA 2.0"],"일식":["Luc Viatour","CC BY-SA 3.0"],"은하수":["Steve Jurvetson","CC BY 2.0"],"별똥별":["Navicore","CC BY 3.0"],"로켓":["새턴 5호, NASA","공개 자료"],"인공위성":["GPS 위성 상상도, NASA","공개 자료"],"우주정거장":["NASA/Crew of STS-132","공개 자료"],"아폴로 11호":["달 착륙선 이글, NASA","공개 자료"],"화성 탐사차":["큐리오시티, NASA/JPL-Caltech/MSSS","공개 자료"],"우주 망원경":["제임스 웹 모형 그림, NASA","공개 자료"],"보이저 1호":["모형 그림, NASA","공개 자료"],"블랙홀":["M87 블랙홀, EHT 공동 연구단","CC BY 4.0"],"구름":["Tiago Fioreze","CC BY-SA 3.0"],"새털구름":["PiccoloNamek","CC BY-SA 3.0"],"양떼구름":["위키미디어 공용","CC BY-SA 3.0"],"뭉게구름":["PiccoloNamek","CC BY-SA 3.0"],"소나기구름":["위키미디어 공용","CC BY-SA 3.0"],"비구름":["위키미디어 공용","CC BY-SA 3.0"],"안개구름":["위키미디어 공용","CC BY-SA 3.0"],"햇무리구름":["Hush","CC BY-SA 4.0"],"비":["Tomasz Sienicki","CC BY 3.0"],"눈":["Alexey Kljatov","CC BY-SA 4.0"],"우박":["NOAA/NSSL","공개 자료"],"안개":["Alex Polezhaev","CC BY 2.0"],"이슬과 서리":["Luc Viatour","CC BY-SA 2.5"],"무지개":["Eric Rolph","CC BY-SA 2.5"],"번개와 천둥":["Mircea Madau","공개 자료"],"바람":["sinanaydinnet","CC BY-SA 4.0"],"태풍":["2013년 태풍 하이옌, NASA","공개 자료"],"계절":["Predavatel","CC BY-SA 3.0"],"여름":["Bruce Fritz, USDA","공개 자료"],"가을":["내장산, IloveU4ever","CC BY-SA 3.0"],"동지":["팥죽, wizdata","CC0"],"노을":["Alvesgaspar","CC BY-SA 3.0"],"그림자":["해시계 앙부일구, Bernat","CC BY-SA 2.0"],"오로라":["미국 공군 Joshua Strang","공개 자료"],"화산":["미국 오거스틴 화산, Cyrus Read, USGS","공개 자료"],"마그마와 용암":["J. D. Griggs, USGS","공개 자료"],"온천":["미국 옐로스톤, Jim Peaco, NPS","공개 자료"],"현무암":["USGS","공개 자료"],"화강암":["위키미디어 공용","CC BY-SA 2.0"],"퇴적암":["미국 유타, Matt Affolter","CC BY-SA 3.0"],"공룡":["티라노사우루스 화석 ‘수’, Connie Ma","CC BY-SA 2.0"],"석회동굴":["Tylerstar23","CC BY-SA 3.0"],"주상절리":["북아일랜드 자이언츠 코즈웨이, Chmee2","CC BY 3.0"],"파도":["Shalom Jacobovitz","CC BY-SA 3.0"],"썰물":["Jon Sullivan","공개 자료"],"얼음":["Takkk","CC BY-SA 3.0"],"수증기":["GRAN","CC BY 3.0"],"강":["Steve Hillebrand, USFWS","공개 자료"],"빙하":["아르헨티나 페리토 모레노 빙하, Luca Galuzzi","CC BY-SA 2.5"],"깊은 바다":["혹등아귀 그림, 위키미디어 공용","공개 자료"],"바다":["Ignacio1800","CC BY-SA 3.0"],"별":["좀생이별, NASA, ESA, AURA/Caltech","공개 자료"],"아르테미스 2호":["NASA","공개 자료"],"누리호":["한국항공우주연구원","공공누리 제1유형"],"다누리":["상상도, 과학기술정보통신부","공공누리 제1유형"],"우주복":["미국 우주복 EMU, Chrismofer","CC BY 4.0"],"낮과 밤":["Dominic Alves","CC BY 2.0"],"춘분과 추분":["NASA","공개 자료"],"봄":["안산, Ken Eckert","CC BY-SA 4.0"],"겨울":["경복궁, 국가유산청","공공누리 제1유형"],"파란 하늘":["Gipabi85","CC0"],"화석":["Amir Ali Iranshahi 3","CC0"],"지진":["hanonimas","CC BY-SA 3.0"],"밀물":["Bill Harrison","CC BY-SA 2.0"],"우주인":["브루스 매캔들리스, NASA","공개 자료"],"갯벌":["고창 갯벌, 국가유산청","공공누리 제1유형"],"지하수":["물 펌프, Karbohut","CC BY-SA 4.0"],"지진해일":["일본 가마쿠라의 대피 안내판, DimiTalen","CC0"]}, CUT = '수성 금성 지구 화성 목성 토성 천왕성 해왕성 달'.split(' ');
 // 사진이 없는 카드의 그림 (Noto Emoji)
-const EMO = {"우주인":"astronaut","별자리":"star","하지":"sun","갯벌":"crab","물의 여행":"water","지하수":"water","지진해일":"mountain"};
+const EMO = {};
 const SRC = [null, 'NASA, 한국천문연구원', 'NASA, 한국천문연구원', '한국천문연구원, NASA', 'NASA, 우주항공청', '기상청, 미국 해양대기청(NOAA)', '기상청, 한국천문연구원, NASA', '미국 지질조사국(USGS), 국가유산청, 기상청', '미국 지질조사국(USGS), 미국 해양대기청(NOAA), 국가유산청'];
 const WD = {}, STAGES = [null];
 CARDS_.trim().split('\n').forEach(l => {
   if (l[0] === '#') { const n = l.replace(/^#\d+ /, ''); STAGES.push({ ex: n, name: n, ids: [] }); return; }
   const [n, a, b, c, q1, q2] = l.split('|'), st = STAGES.length - 1; WD[n] = { st, n, t: a, c: [a, b, c], q: [q1, q2] }; STAGES[st].ids.push(n);
 });
-const NST = STAGES.length - 1, ALL = Object.keys(WD), sideOf = st => st > 4 ? 1 : 0;
+const NST = STAGES.length - 1, ALL = Object.keys(WD);
 const PLANETS = STAGES[1].ids.slice(1, 9), PHASE = { 초승달: 45, 상현달: 90, 보름달: 180, 하현달: 270, 그믐달: 315 }, PHASES = Object.keys(PHASE), CONS = Object.keys(CON), CLOUDS = STAGES[5].ids.slice(1, 8), LAYERS = ['지각', '맨틀', '외핵', '내핵'];
 // 지름(킬로미터): NASA 행성 자료표
 const DIA = { 해: 1391400, 수성: 4879, 금성: 12104, 지구: 12756, 화성: 6792, 목성: 142984, 토성: 120536, 천왕성: 51118, 해왕성: 49528, 달: 3475, 명왕성: 2376 };
@@ -937,7 +940,12 @@ const PACK = {
   지진해일: ['바닷가에 있는데 땅이 크게 흔들렸어요. 어떻게 할까요?', ['mountain', '높은 곳으로 가기'], '지진해일이 올 수 있어요. 바다를 구경하지 말고 얼른 높은 곳으로 가요.', [['beach', '모래밭에 있기'], ['swim', '헤엄치기'], ['shell', '조개 줍기']]],
   밀물: ['갯벌에 물이 들어오기 시작해요. 어떻게 할까요?', ['walk', '얼른 밖으로 나오기'], '물은 생각보다 빨리 차올라요. 어른과 함께 바로 나와요.', [['shell', '조개 더 줍기'], ['crab', '게 더 잡기'], ['sit', '앉아서 쉬기']]],
 };
-const GAMES2 = [['ord', 'size', 'moon', 'con', 'what', 're'], ['cloud', 'water', 'core', 'pack', 'bolt', 'look', 're']];
+// 분야: 이름, 탭 그림, 주제 번호, 놀이, 화면 하늘빛(ngt 밤, day 낮). 새 분야는 맨 뒤에 더하면 탭과 배지 묶음, 부모님 기록에 함께 나와요. 맨 끝 놀이 앞의 것이 그 분야의 '무엇일까요?'예요
+const FIELDS = [
+  { n: '우주', p: 'rocket', st: [1, 2, 3, 4], g: ['ord', 'size', 'moon', 'con', 'what', 're'], c: 'ngt' },
+  { n: '지구와 날씨', p: 'cloud', st: [5, 6, 7, 8], g: ['cloud', 'water', 'core', 'pack', 'bolt', 'look', 're'], c: 'day' },
+];
+const fieldOf = st => FIELDS.findIndex(f => f.st.includes(st)), whatOf = st => FIELDS[fieldOf(st)].g.at(-2), WHATS = FIELDS.map(f => f.g.at(-2));
 const GST = { ord: 1, size: 1, moon: 2, con: 3, what: 1, cloud: 5, water: 8, core: 7, pack: 5, bolt: 5, look: 5 };
 
 const G_ICON = {
@@ -977,16 +985,19 @@ function coreSVG(n = 4, hi = '') {
   return `<svg class="core" viewBox="0 0 100 100" aria-hidden="true"><image href="photo/지구.webp" x="1" y="1" width="98" height="98"/>${LAYERS.map((x, i) => `<path d="M50 50V${50 - LAYC[x][1]}A${LAYC[x][1]} ${LAYC[x][1]} 0 0 1 ${50 + LAYC[x][1]} 50Z" fill="${i < n ? LAYC[x][0] : '#2A3468'}" stroke="${hi === x ? '#fff' : '#0B1030'}" stroke-width="${hi === x ? 1.800 : .5}"/>`).join('')}${hi ? LAYERS.filter(x => x === hi).map(x => `<path d="M50 50V${50 - LAYC[x][1]}A${LAYC[x][1]} ${LAYC[x][1]} 0 0 1 ${50 + LAYC[x][1]} 50Z" fill="none" stroke="#fff" stroke-width="1.800"/>`).join('') : ''}</svg>`;
 }
 const SUNSVG = '<svg class="sunb" viewBox="0 0 100 100" aria-hidden="true"><defs><radialGradient id="sg"><stop offset="0" stop-color="#FFF6B8"/><stop offset=".6" stop-color="#FFC531"/><stop offset="1" stop-color="#F2801E"/></radialGradient></defs><circle cx="50" cy="50" r="49" fill="url(#sg)"/></svg>';
+// 하지: 여름 해는 높이, 겨울 해는 낮게 지나가요. 물의 여행: 바다 → 수증기 → 구름 → 비 → 강
+const HAJI = '<svg viewBox="0 0 100 100" aria-hidden="true"><path d="M8 78A42 60 0 0 1 92 78" fill="none" stroke="#F2801E" stroke-width="1.6" stroke-dasharray="3 3"/><path d="M22 78A28 20 0 0 1 78 78" fill="none" stroke="#5B90A8" stroke-width="1.6" stroke-dasharray="3 3"/><circle cx="50" cy="18" r="10" fill="#FFC531" stroke="#F2801E" stroke-width="1.5"/><circle cx="50" cy="58" r="6" fill="#FFE9A8" stroke="#5B90A8" stroke-width="1.2"/><path d="M0 78h100v22H0z" fill="#8CC97A"/><path d="M45 78v-7l5-4.500 5 4.500v7z" fill="#fff" stroke="#C8553D" stroke-width="1.2"/><g font-size="6.500" font-weight="800" fill="#143A52" text-anchor="middle" font-family="Noto Sans KR,system-ui,sans-serif"><text x="50" y="38">하지</text><text x="68" y="60">동지</text><text x="8" y="90">동</text><text x="50" y="90">남</text><text x="92" y="90">서</text></g></svg>';
+const CYCLE = '<svg viewBox="0 0 100 100" aria-hidden="true"><path d="M58 100L78 42l22 30v28z" fill="#8FA77C"/><path d="M78 42l-6 17 6-3 5 4 4-6z" fill="#fff"/><path d="M0 80q8-5 16 0t16 0 16 0 14 0v20H0z" fill="#3FA0D0"/><path d="M80 62q-8 10-14 14t-10 7" fill="none" stroke="#3FA0D0" stroke-width="4" stroke-linecap="round"/><path d="M60 34a9 9 0 0 1 2-18 13 13 0 0 1 24-3 10 10 0 0 1 2 21z" fill="#fff" stroke="#9DB7C6" stroke-width="1.2"/><path d="M68 39l-2 6M76 39l-2 6M84 39l-2 6" stroke="#2C86C0" stroke-width="2" stroke-linecap="round"/><circle cx="15" cy="16" r="9" fill="#FFC531"/><path d="M14 72q-5-7 0-13t0-12M26 72q-5-7 0-13t0-12M38 72q-5-7 0-13t0-12" fill="none" stroke="#fff" stroke-width="2.600" stroke-linecap="round"/><path d="M30 40Q38 26 52 25m-5-4 6 4-5 5" fill="none" stroke="#D7583D" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 // 카드 그림: 달 모양·별자리·지구 속은 그리고, 나머지는 사진이나 그림
 function art(id) {
-  if (id === '해') return SUNSVG;
+  if (id === '해') return SUNSVG; if (id === '하지') return HAJI; if (id === '물의 여행') return CYCLE; if (id === '별자리') return conSVG('오리온자리');
   if (PHASE[id]) return moonSVG(PHASE[id]); if (CON[id]) return conSVG(id); if (LAYC[id]) return coreSVG(4, id);
   if (PHOTOS[id]) return `<img class="${CUT.includes(id) ? 'cutp' : 'phot'}" src="photo/${id.replace(/ /g, '_')}.webp" alt="" draggable="false">`;
   return pic(EMO[id] || 'star', 'emo');
 }
-const skyC = st => sideOf(st) ? 'day' : 'ngt', artB = (id, c = '') => `<span class="art ${skyC(WD[id].st)} ${c}">${art(id)}</span>`, thumb = id => artB(id, 'th');
+const skyC = st => FIELDS[fieldOf(st)].c, artB = (id, c = '') => `<span class="art ${skyC(WD[id].st)} ${c}">${art(id)}</span>`, thumb = id => artB(id, 'th');
 // 사진만 보고는 답을 알기 어려운 카드는 '무엇일까요?'에 내지 않아요
-const SHY = '밀물 썰물 춘분과_추분 그림자 여름 안개구름 비구름 수증기'.split(' ').map(x => x.replace('_', ' ')), hasPic = id => id === '해' || !!PHOTOS[id] && !SHY.includes(id) || !!PHASE[id] || !!CON[id] || !!LAYC[id];
+const SHY = '우주인 지진해일 지하수 밀물 썰물 춘분과_추분 그림자 여름 안개구름 비구름 수증기'.split(' ').map(x => x.replace('_', ' ')), hasPic = id => id === '해' || !!PHOTOS[id] && !SHY.includes(id) || !!PHASE[id] || !!CON[id] || !!LAYC[id];
 // 한 줄에 다 못 들어가면 문장마다 줄을 바꿔요
 const sent = t => t.split(/(?<=[.!?]) /).map(x => `<span class="sn">${x}</span>`).join(' ');
 const srcOf = id => `<small class="src">출처: ${SRC[WD[id].st]}${PHOTOS[id] ? ' · ' + phoBy([id]) : ''}</small>`;
@@ -1006,14 +1017,14 @@ const lvl = id => P.wd[id] || 0;
 function chooseIds(ids, n) {
   return ids.map((id, i) => [id, (id in P.wd ? lvl(id) : .7 + 2.6 * i / ids.length) + Math.random() * .9]).sort((a, b) => a[1] - b[1]).slice(0, n).map(x => x[0]);
 }
-const poolOf = g => g === 'what' || g === 'look' ? ALL.filter(id => sideOf(WD[id].st) === (g === 'look' ? 1 : 0) && hasPic(id) && !PHASE[id]) : g === 'size' ? Object.keys(DIA) : g === 'moon' ? PHASES : g === 'con' ? CONS : g === 'cloud' ? CLOUDS : g === 'pack' ? Object.keys(PACK) : g === 'bolt' ? range(5, () => '번개와 천둥') : ALL;
+const poolOf = g => WHATS.includes(g) ? ALL.filter(id => whatOf(WD[id].st) === g && hasPic(id) && !PHASE[id]) : g === 'size' ? Object.keys(DIA) : g === 'moon' ? PHASES : g === 'con' ? CONS : g === 'cloud' ? CLOUDS : g === 'pack' ? Object.keys(PACK) : g === 'bolt' ? range(5, () => '번개와 천둥') : ALL;
 // 같은 놀이에 섞으면 헷갈리는 짝. 보기에 함께 넣지 않아요
 const TWIN = [['구름', '새털구름', '양떼구름', '뭉게구름', '소나기구름', '비구름', '안개구름', '햇무리구름'], ['안개', '안개구름'], ['비', '비구름'], ['화산', '마그마와 용암'], ['강', '물의 여행'], ['바다', '파도', '밀물', '지진해일'], ['썰물', '갯벌'], ['로켓', '누리호', '아르테미스 2호'], ['우주복', '우주인', '아폴로 11호'], ['인공위성', '우주정거장', '다누리', '보이저 1호'], ['달', '달의 바다', '보름달'], ['별', '별자리', '은하수'], ['노을', '봄', '여름'], ['현무암', '주상절리'], ['봄', '계절'], ['가을', '계절'], ['겨울', '계절', '눈'], ['얼음', '빙하'], ['낮과 밤', '계절']];
 const twin = (a, b) => TWIN.some(t => t.includes(a) && t.includes(b));
 function newQ(g, id, i = 0) {
   const w = WD[id], q = { g, id, miss: 0, out: [], done: false }, four = (a, l) => mix([a, ...mix(uniq(l).filter(x => x !== a)).slice(0, 3)]), same = STAGES[w.st].ids;
   q.ans = id;
-  if (g === 'what' || g === 'look') q.opts = four(id, same.filter(x => !twin(x, id) && hasPic(x)));
+  if (WHATS.includes(g)) q.opts = four(id, same.filter(x => !twin(x, id) && hasPic(x)));
   else if (g === 'cloud') q.opts = four(id, CLOUDS.filter(x => !(['비구름', '안개구름'].includes(x) && ['비구름', '안개구름'].includes(id)))); // 두 구름은 사진으로 가리기 어려워요
   else if (g === 'clue') { q.txt = w.q[P.lv === 1 ? 0 : P.lv === 3 ? 1 : i % 2]; q.opts = four(id, same); }
   else if (g === 'moon') { q.rev = i % 2 === 1; q.opts = four(id, PHASES); }
@@ -1028,9 +1039,9 @@ let GR = null; // 하고 있는 판 { st 묶음(다시 풀기는 0), k 놀이, q
 function startRound(st, k, x) {
   let qs, more = {};
   if (k === 're') { qs = P.retry.filter(x => WD[x.id]).slice(0, ROUND).map((x, i) => newQ(x.g, x.id, i)); if (!qs.length) { toast('다시 풀 문제가 없어요. 틀린 문제가 여기에 모여요!'); return; } st = 0; }
-  else if (k === 'quiz') { st = more.rg = x; qs = chooseIds(STAGES[x].ids, ROUND).map((id, i) => newQ(PHASE[id] ? 'moon' : i % 2 && hasPic(id) ? sideOf(x) ? 'look' : 'what' : 'clue', id, i)); }
+  else if (k === 'quiz') { st = more.rg = x; qs = chooseIds(STAGES[x].ids, ROUND).map((id, i) => newQ(PHASE[id] ? 'moon' : i % 2 && hasPic(id) ? whatOf(x) : 'clue', id, i)); }
   else if (SEQ[k]) { st = GST[k]; const S = SEQ[k]; qs = S.l.map(([id], i) => ({ g: 'seq', k, id, first: !i, miss: 0, out: [], done: false })).concat((S.quiz ? mix(S.quiz).slice(0, 3) : []).map((id, i) => newQ('clue', id, i))); more.tray = mix(S.l.map(x => x[0])); }
-  else { st = GST[k]; qs = chooseIds(poolOf(k), ROUND).map((id, i) => newQ(k, id, i)); if (k === 'what' || k === 'look') st = WD[qs[0].id].st; }
+  else { st = GST[k]; qs = chooseIds(poolOf(k), ROUND).map((id, i) => newQ(k, id, i)); if (WHATS.includes(k)) st = WD[qs[0].id].st; }
   GR = { st, k, qs, i: 0, at: Date.now(), ...more }; P.gk = k; hush(); go('game'); saveP(); askQ();
 }
 const qNow = () => GR.qs[GR.i];
@@ -1112,9 +1123,9 @@ const learned = (ids, p = P) => ids.filter(id => (p.wd[id] || 0) >= 2).length;
 // 읽은 깊이: 1 만나기, 2 알아보기, 3 박사 되기
 const readN = (ids, d = 1, p = P) => ids.filter(id => (p.rd[id] || 0) >= d).length;
 
-/* --- 첫 화면: 우주 / 날씨와 지구 --- */
+/* --- 첫 화면: 분야 탭과 주제, 놀이 --- */
 let homeAt = 0, TP = 1;
-const homeSw = () => `<div class="wtabs hsw" role="group" aria-label="고르기">${['우주', '날씨와 지구'].map((n, i) => `<button class="${homeAt === i ? 'on' : ''}" data-act="home" data-i="${i}" aria-pressed="${homeAt === i}">${n}</button>`).join('')}</div>`;
+const homeSw = () => `<div class="fld${FIELDS.length > 3 ? ' many' : ''}" role="group" aria-label="분야 고르기">${FIELDS.map((f, i) => `<button class="${homeAt === i ? 'on' : ''}" data-act="home" data-i="${i}" aria-pressed="${homeAt === i}">${pic(f.p)}<span>${f.n.replace(/ /g, ' <wbr>')}</span></button>`).join('')}</div>`;
 const gBtn = k => `<button data-act="play" data-k="${k}" ${k === 're' && !P.retry.length ? 'data-off="1"' : ''}><i class="ic">${ico(G_ICON[k])}</i><span><strong>${GNAME[k]}</strong><small>${k === 're' ? P.retry.length ? `틀린 것 ${P.retry.length}개` : '틀리면 모여요' : GDESC[k]}</small></span></button>`;
 const TPIC = [null, '토성', '달', '북두칠성', '로켓', '무지개', '계절', '화산', '파도'];
 const day0 = (d = new Date()) => new Date(d.getFullYear(), d.getMonth(), d.getDate());
@@ -1122,7 +1133,7 @@ function vPick() {
   const e = nightMoon(day0()), full = crossDay(day0(), 180), now = new Date(), r = P.sky[today()], sk = r && SKYS.find(x => x[0] === r.s);
   const L = homeAt ? `<button class="stage day hp" data-act="sky-day" data-d="${today()}">${pic(sk ? sk[1] : 'cloud', 'emo')}<span><small>오늘 날씨는 어때요?</small><b>${sk ? sk[2] : '창밖을 봐요'}</b><em>${r ? '고쳐 쓰기' : '오늘 날씨 적기'}</em></span></button>`
     : `<button class="stage ngt hp" data-act="sky-day" data-d="${today()}">${moonSVG(e)}<span><small>${now.getMonth() + 1}월 ${now.getDate()}일 밤의 달</small><b>${full ? '가장 둥근 보름달' : moonName(e)}</b><em>하늘 일기 쓰기</em></span></button>`;
-  return `${header()}<div class="scroll en0"><div class="e hm2">${L}<div class="hr3">${homeSw()}<div class="tpc">${range(4, i => i + 1 + homeAt * 4).map(s => `<button data-act="topic" data-i="${s}">${artB(TPIC[s])}<b>${STAGES[s].name}</b><small>카드 ${readN(STAGES[s].ids)} / ${STAGES[s].ids.length}</small></button>`).join('')}</div><div class="pl">${GAMES2[homeAt].map(gBtn).join('')}</div></div></div></div>${tabs()}`;
+  return `${header()}<div class="scroll en0"><div class="e hm2">${L}<div class="hr3">${homeSw()}<div class="tpc">${FIELDS[homeAt].st.map(s => `<button data-act="topic" data-i="${s}">${artB(TPIC[s])}<b>${STAGES[s].name}</b><small>카드 ${readN(STAGES[s].ids)} / ${STAGES[s].ids.length}</small></button>`).join('')}</div><div class="pl">${FIELDS[homeAt].g.map(gBtn).join('')}</div></div></div></div>${tabs()}`;
 }
 /* --- 주제: 카드 모음과 퀴즈 --- */
 const dep = n => `<span class="dep" aria-label="${n ? ['', '만나기', '알아보기', '박사 되기'][n] + '까지 읽음' : '아직 안 읽음'}">${range(3, i => `<i class="${i < n ? 'on' : ''}"></i>`).join('')}</span>`;
@@ -1184,7 +1195,7 @@ function skyBox(k) {
 const GACT = {
   home: d => { homeAt = +d.i; SFX.tap(); go('pick'); },
   play: d => { if (d.off) { toast('틀린 문제가 없어요. 놀이를 하다 틀리면 여기에 모여요!'); return; } startRound(0, d.k); },
-  topic: d => { TP = +d.i; homeAt = sideOf(TP); SFX.tap(); go('topic'); },
+  topic: d => { TP = +d.i; homeAt = fieldOf(TP); SFX.tap(); go('topic'); },
   card: d => openCard(d.id), quiz: () => startRound(TP, 'quiz', TP),
   'sky-day': d => { SFX.tap(); skyBox(d.d); },
   'sky-mv': d => { const m = skyAt || day0(); skyAt = new Date(m.getFullYear(), m.getMonth() + +d.v, 1); SFX.tap(); render(); },
@@ -1311,10 +1322,10 @@ function badgeList() {
   const n = badgeCount(), near = BADGES.filter(b => !P.badges[b.id]).map(b => [b, b.meter(P)]).filter(([, m]) => m && m[0] > 0).sort(([, x], [, y]) => y[0] / y[1] - x[0] / x[1]).slice(0, 3);
   return `<div class="cardx badge-list" id="all-badges">
     ${near.length ? `<div class="almost"><b>곧 받을 수 있어요</b>${near.map(([b, m]) => `<button data-act="badge-info" data-id="${b.id}"><span>${esc(b.name)}</span><em>${m.join(' / ')}</em></button>`).join('')}</div>` : ''}
-    <div class="bgrp" role="group" aria-label="배지 종류">${['전체', '공통', '우주', '날씨와 지구', '놀이', '하늘 일기'].map((n, i) => `<button class="${badgeGrp === i ? 'on' : ''}" data-act="badge-grp" data-i="${i}" aria-pressed="${badgeGrp === i}">${n}</button>`).join('')}</div>
-    <div class="bsets${[1, 4, 5].includes(badgeGrp) ? ' one' : ''}">${[BSETS, ['all'], ['s1', 's2', 's3', 's4'], ['s5', 's6', 's7', 's8'], ['g'], ['sky']][badgeGrp].map(k => { const [a, z] = setGot(k); return `<button data-act="badge-set" data-k="${k}" aria-label="${setName(k)} 배지, ${z}개 가운데 ${a}개">${BADGES.some(b => b.set === k && P.album.unread.includes(b.id)) ? '<em class="new-tag">NEW</em>' : ''}<span class="pic">${k === 'all' ? STAR(40) : gameIcon(k)}</span><b>${setName(k)}</b><small>${a} / ${z}</small><span class="bar8"><i style="width:${a * 100 / z}%"></i></span></button>`; }).join('')}</div></div>${badgeDialog}`;
+    <div class="bgrp" role="group" aria-label="배지 종류">${['전체', '공통', ...FIELDS.map(f => f.n), '놀이', '하늘 일기'].map((n, i) => `<button class="${badgeGrp === i ? 'on' : ''}" data-act="badge-grp" data-i="${i}" aria-pressed="${badgeGrp === i}">${n}</button>`).join('')}</div>
+    <div class="bsets${badgeGrp ? ' one' : ''}">${[BSETS, ['all'], ...FIELDS.map(f => f.st.map(s => 's' + s)), ['g'], ['sky']][badgeGrp].map(k => { const [a, z] = setGot(k); return `<button data-act="badge-set" data-k="${k}" aria-label="${setName(k)} 배지, ${z}개 가운데 ${a}개">${BADGES.some(b => b.set === k && P.album.unread.includes(b.id)) ? '<em class="new-tag">NEW</em>' : ''}<span class="pic">${k === 'all' ? STAR(40) : gameIcon(k)}</span><b>${setName(k)}</b><small>${a} / ${z}</small><span class="bar8"><i style="width:${a * 100 / z}%"></i></span></button>`; }).join('')}</div></div>${badgeDialog}`;
 }
-let badgeOf = 'all', badgeGrp = 0; // badgeGrp: 0 전체, 1 공통, 2 우주, 3 날씨와 지구, 4 놀이, 5 하늘 일기
+let badgeOf = 'all', badgeGrp = 0; // badgeGrp: 0 전체, 1 공통, 그다음 분야마다 하나, 놀이, 하늘 일기
 function vBadges() {
   const list = BADGES.filter(b => b.set === badgeOf), [a, z] = setGot(badgeOf);
   return `${header()}${bookTop()}<div class="scroll"><div class="cardx badge-list"><div class="row" style="gap:10px;margin-bottom:10px"><button class="nzb" data-back data-act="album-open">배지 묶음</button><b style="flex:1;font-size:19px">${setName(badgeOf)} 배지</b><b class="muted">${a} / ${z}</b></div>
@@ -1750,7 +1761,7 @@ function vReport() {
     <div class="kpi"><div><b>${n}개</b>푼 문제</div><div><b>${n ? Math.round(100 * solo / n) + '%' : '-'}</b>한 번에 맞힘</div><div><b>${time}</b>놀이 시간</div></div><div class="rp">
     <div class="card" style="padding:12px"><b>날짜별 푼 문제</b>
       <div style="display:flex;align-items:flex-end;gap:4px;height:120px;margin-top:8px" role="img" aria-label="날짜별 푼 문제 ${lg.map(x => x.w + ' ' + x.n).join(', ')}">${lg.map(x => `<div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:4px"><span class="muted" style="font-size:11px">${x.n}</span><div style="width:22px;height:${Math.max(3, Math.round(x.n / mx * 80))}px;background:${x === lg[6] ? 'var(--acc)' : x.n ? 'var(--accl)' : 'var(--lock)'};border-radius:6px 6px 2px 2px"></div><b style="font-size:12px">${x.w}</b></div>`).join('')}</div></div>
-    ${box('지금까지 익힌 것', range(NST, i => i + 1).map(s => rate(STAGES[s].name, STAGES[s].ids.length, learned(STAGES[s].ids))).join(''))}
+    ${box('지금까지 익힌 것', FIELDS.map(f => `<small class="muted" style="font-weight:800">${f.n}</small>` + f.st.map(s => rate(STAGES[s].name, STAGES[s].ids.length, learned(STAGES[s].ids))).join('')).join(''))}
     ${box('카드와 하늘 일기', `<div class="stk"><button data-act="tab" data-v="pick"><b>${readN(ALL)} / ${ALL.length}장</b><small>읽은 카드 · 박사 되기까지 ${readN(ALL, 3)}장</small></button><button data-act="tab" data-v="words"><b>${skyN()}일</b><small>하늘을 적은 날</small></button></div>`)}
     ${box('놀이별 한 번에 맞힌 비율', Object.entries(gs).map(([k, v]) => rate(GNAME[k], ...v)).join('') || none('아직 푼 문제가 없어요'))}
     ${box('자주 틀리는 것', stuck.length ? `<div class="stk">${stuck.map(x => `<button data-act="r-hear" data-id="${esc(x.id)}"><b>${esc(WD[x.id].n)}</b><small>${GNAME[x.g]} · ${x.n}번</small></button>`).join('')}</div><span class="muted" style="font-size:13px">다시 풀기에서 맞히면 빠져요</span>` : none('지금은 없어요'))}

@@ -4,9 +4,9 @@
 
 ## 할 수 있는 것
 
-- **과학 카드 110장:** 우주(태양계, 달, 별과 별자리, 우주 탐험)와 날씨와 지구(구름과 비, 계절과 낮밤, 땅속과 화산, 바다와 물). 카드마다 '만나기 → 알아보기 → 박사 되기' 세 깊이가 있어요.
+- **과학 카드 110장:** 우주(태양계, 달, 별과 별자리, 우주 탐험)와 지구와 날씨(구름과 비, 계절과 낮밤, 땅속과 화산, 바다와 물). 카드마다 '만나기 → 알아보기 → 박사 되기' 세 깊이가 있어요.
 - **우주 놀이:** 행성 차례 놓기, 크기 견주기, 달 모양 맞추기, 별자리 잇기, 무엇일까요?
-- **날씨와 지구 놀이:** 구름 이름 맞히기, 물의 여행, 지구 속 쌓기, 어떻게 할까?(날씨와 안전), 번개와 천둥, 무엇일까요?
+- **지구와 날씨 놀이:** 구름 이름 맞히기, 물의 여행, 지구 속 쌓기, 어떻게 할까?(날씨와 안전), 번개와 천둥, 무엇일까요?
 - **하늘 일기:** 달력에 날마다 그날 밤의 달 모양이 나와요. 하늘과 바람, 따뜻하기, 한 줄을 적어요. 달 모양은 인터넷 없이 날짜로 셈해요.
 - **다시 풀기, 도감, 부모님 기록:** 하늘 친구 16명과 배지 237개를 모아요.
 
@@ -105,4 +105,8 @@
   - 화석: [원본](https://commons.wikimedia.org/wiki/File:Polished_fossil_ammonite_01.jpg), Amir Ali Iranshahi 3, CC0
   - 지진: [원본](https://commons.wikimedia.org/wiki/File:Earthquake_crack_in_a_small_road_between_rice_paddies.jpg), hanonimas, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
   - 밀물: [원본](https://commons.wikimedia.org/wiki/File:High_tide_at_Avoch_-_geograph.org.uk_-_7751683.jpg), Bill Harrison, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)
+  - 우주인: [원본](https://commons.wikimedia.org/wiki/File:Bruce_McCandless_II_during_EVA_in_1984.jpg), 브루스 매캔들리스, NASA, 공개 자료
+  - 갯벌: [원본](https://commons.wikimedia.org/wiki/File:Gochang_tidal_flat_01.jpg), 고창 갯벌, 국가유산청, 공공누리 제1유형
+  - 지하수: [원본](https://commons.wikimedia.org/wiki/File:Gartenpumpe_-_Handbetrieb.jpg), 물 펌프, Karbohut, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 지진해일: [원본](https://commons.wikimedia.org/wiki/File:Tsunami_evacuation_route_sign_on_the_road%2C_Kamakura%2C_2016.jpg), 일본 가마쿠라의 대피 안내판, DimiTalen, CC0
 - 목소리: 이 기기의 한국어 음성
