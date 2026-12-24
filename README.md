@@ -1,10 +1,10 @@
 # 과학이랑 놀자!
 
-우주와 지구, 힘과 물질, 우리 몸을 카드와 놀이로 만나고 하늘 일기를 쓰는 과학 놀이예요. 과학을 좋아하는 어린이를 위해 만들었고, 학년에 묶지 않았어요. '놀자' 시리즈(음악·한자·퍼즐·계산·장기·영어·한글·지도·과학) 가운데 하나예요.
+우주와 지구, 힘과 물질, 우리 몸, 동물과 식물을 카드와 놀이로 만나고 하늘 일기를 쓰는 과학 놀이예요. 과학을 좋아하는 어린이를 위해 만들었고, 학년에 묶지 않았어요. '놀자' 시리즈(음악·한자·퍼즐·계산·장기·영어·한글·지도·과학) 가운데 하나예요.
 
 ## 할 수 있는 것
 
-- **과학 카드 190장:** 우주(태양계, 달, 별과 별자리, 우주 탐험)와 지구와 날씨(구름과 비, 계절과 낮밤, 땅속과 화산, 바다와 물), 힘과 물질(힘과 움직임, 자석과 전기, 빛과 소리, 물질의 변화), 우리 몸(뼈와 근육, 몸속 일꾼, 다섯 감각과 뇌, 이와 건강). 카드마다 '만나기 → 알아보기 → 박사 되기' 세 깊이가 있어요.
+- **과학 카드 230장:** 우주(태양계, 달, 별과 별자리, 우주 탐험)와 지구와 날씨(구름과 비, 계절과 낮밤, 땅속과 화산, 바다와 물), 힘과 물질(힘과 움직임, 자석과 전기, 빛과 소리, 물질의 변화), 우리 몸(뼈와 근육, 몸속 일꾼, 다섯 감각과 뇌, 이와 건강), 동물과 식물(공룡 시대, 곤충과 한살이, 바다 동물, 씨앗과 꽃). 카드마다 '만나기 → 알아보기 → 박사 되기' 세 깊이가 있어요.
 - **오늘 밤 하늘:** 서울에서 보이는 달과 행성, 별자리를 날짜와 시각으로 셈해 보여 줘요. 고개를 돌리듯 끌어 보고, 진짜 하늘에서 본 것을 모아요. 인터넷이 없어도 돼요.
 - **행성 여행:** 지구에서 30cm 뛰는 힘으로 달과 행성에서 뛰면 얼마나 올라가는지 봐요.
 - **우주 놀이:** 하늘에서 찾기, 행성 차례 놓기, 크기 견주기, 달 모양 맞추기, 별자리 잇기, 무엇일까요?
@@ -12,8 +12,9 @@
 - **힘과 물질 놀이:** 시소 균형 맞추기, 썰매 밀기, 자석에 붙을까, 전구에 불 켜기, 빛과 그림자, 소리 만들기, 뜰까 가라앉을까, 얼고 녹고. 먼저 짐작하고, 화면에서 해 보고, 까닭을 들어요. 짐작이 틀려도 별이 줄지 않아요.
 - **몸속 지도:** 몸 그림을 눌러 뼈와 몸속, 감각 기관 22곳이 어디에 있는지 알아봐요.
 - **우리 몸 놀이:** 뼈 맞추기, 팔 굽혔다 펴기, 심장과 숨, 음식이 가는 길, 눈은 어떻게 볼까, 착시 그림, 이가 하는 일, 세균 막기, 무엇일까요?
+- **동물과 식물 놀이:** 공룡 탐정, 곤충 살펴보기, 나비의 한살이, 바다 동물의 비밀, 식물 키우기, 씨앗의 한살이, 씨앗의 여행, 무엇일까요?
 - **하늘 일기:** 달력에 날마다 그날 밤의 달 모양이 나와요. 하늘과 바람, 따뜻하기, 한 줄을 적어요. 달 모양은 인터넷 없이 날짜로 셈해요.
-- **다시 풀기, 도감, 부모님 기록:** 하늘 친구 16명과 배지 411개를 모아요.
+- **다시 풀기, 도감, 부모님 기록:** 하늘 친구 16명과 배지 490개를 모아요.
 
 ## 설치하기
 
@@ -28,6 +29,7 @@
 - 설명: 아래 기관의 자료와 맞춰 보며 새로 썼어요. NASA, 한국천문연구원 천문우주지식정보, 우주항공청·한국항공우주연구원 발표, 기상청, 국가유산청, 미국 지질조사국(USGS), 미국 해양대기청(NOAA)·국립기상청(NWS)
 - 힘과 물질: NASA, 미국 에너지정보청(EIA), 미국 에너지부, 미국 해양대기청(NOAA), 미국 기상청(NWS), 미국 국립표준기술연구소(NIST), 미국 국립공원관리청(NPS), 미국화학회(ACS), 스미스소니언 항공우주박물관, 미국 의회도서관, 엑스플로라토리움, 사이언스 월드, 경기도 소방재난본부 감전 예방 수칙
 - 우리 몸: 질병관리청(손 씻기, 기침 예절), 미국 국립보건원(NIH), 미국 질병통제예방센터(CDC), 네무어스 키즈헬스. 알기 쉬운 설명일 뿐 진단이나 치료를 대신하지 않아요.
+- 동물과 식물: 런던 자연사박물관, 미국 자연사박물관, 스미스소니언, 미국 해양대기청(NOAA), 미국 농무부 산림청, 미국 식물원, 농촌진흥청, 국가유산청
 - 행성의 크기와 도는 시간: NASA 행성 자료표(Planetary Fact Sheet)
 - 행성의 자리: NASA 제트추진연구소(JPL)의 행성 궤도 근사 요소. 행성마다 끌어당기는 힘과 하루 길이, 기온: NASA 행성 자료표
 - 별자리의 별 자리와 밝기: d3-celestial (BSD-3-Clause, © 2015 Olaf Frohn)
@@ -153,4 +155,42 @@
   - 전기: [원본](https://commons.wikimedia.org/wiki/File:Electricity_pylon.jpg), 송전탑, Arnoldius, [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
   - 콘센트: [원본](https://commons.wikimedia.org/wiki/File:Steckdose.jpg), 독일 콘센트, Bran, 공개 자료
   - 빛: [원본](https://commons.wikimedia.org/wiki/File:Sunbeams_in_forest.jpg), 숲에 비친 햇빛, Edward Dalmulder, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
+  - 티라노사우루스: [원본](https://commons.wikimedia.org/wiki/File:Tyrannosaurus_Rex_Holotype.jpg), Scott Robert Anselmo, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 트리케라톱스: [원본](https://commons.wikimedia.org/wiki/File:LA-Triceratops_mount-2.jpg), Allie Caulfield, MathKnight, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 브라키오사우루스: [원본](https://commons.wikimedia.org/wiki/File:Giraffatitan_brancai_Naturkundemuseum_Berlin.jpg), 기라파티탄 뼈, Axel Mauruszat, 출처 표시
+  - 스테고사우루스: [원본](https://commons.wikimedia.org/wiki/File:Stegosaurus_Senckenberg.jpg), EvaK, [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
+  - 벨로키랍토르: [원본](https://commons.wikimedia.org/wiki/File:Velociraptor_Wyoming_Dinosaur_Center.jpg), Ben Townsend, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
+  - 안킬로사우루스: [원본](https://commons.wikimedia.org/wiki/File:Euoplocephalus.jpg), 에우오플로케팔루스 모형, Elekes Andor, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 파라사우롤로푸스: [원본](https://commons.wikimedia.org/wiki/File:Parasaurolophus_cyrtocristatus.jpg), Lisa Andres, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
+  - 스피노사우루스: [원본](https://commons.wikimedia.org/wiki/File:Spinosaurus_skeleton.jpg), Kabacchi, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
+  - 프테라노돈: [원본](https://commons.wikimedia.org/wiki/File:Pteranodon_longiceps.jpg), Son of Groucho, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
+  - 공룡 발자국: [원본](https://commons.wikimedia.org/wiki/File:Dinosaur_Ridge_tracks.JPG), 미국 공룡 능선, Footwarrior, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 개미: [원본](https://commons.wikimedia.org/wiki/File:Ants_eating_fruit.jpg), Zainichi Gaikokujin, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+  - 꿀벌: [원본](https://commons.wikimedia.org/wiki/File:Apis_mellifera_Western_honey_bee.jpg), Andreas Trepte, [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
+  - 나비: [원본](https://commons.wikimedia.org/wiki/File:Papilio_machaon.jpg), Adrian198cm, 공개 자료
+  - 애벌레: [원본](https://commons.wikimedia.org/wiki/File:Chenille_de_Grand_porte_queue_%28macaon%29.jpg), Didier Descouens, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 번데기: [원본](https://commons.wikimedia.org/wiki/File:Papilio_machaon_chrysalis.jpg), Wolfgang Girnus, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 잠자리: [원본](https://commons.wikimedia.org/wiki/File:Sympetrum_flaveolum_-_side_%28aka%29.jpg), André Karwath, [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
+  - 무당벌레: [원본](https://commons.wikimedia.org/wiki/File:Coccinella_magnifica01.jpg), Gilles San Martin, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)
+  - 장수풍뎅이: [원본](https://commons.wikimedia.org/wiki/File:Allomyrina_dichotoma.jpg), 왼쪽이 수컷, Andrey Butko, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 거미: [원본](https://commons.wikimedia.org/wiki/File:Argiope_bruennichi_01.jpg), 긴호랑거미, Hamon jp, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 대왕고래: [원본](https://commons.wikimedia.org/wiki/File:Anim1754_-_Flickr_-_NOAA_Photo_Library.jpg), NOAA Photo Library, 공개 자료
+  - 돌고래: [원본](https://commons.wikimedia.org/wiki/File:Tursiops_truncatus_01.jpg), NASA, 공개 자료
+  - 상어: [원본](https://commons.wikimedia.org/wiki/File:White_shark.jpg), 백상아리, Terry Goss, [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/)
+  - 문어: [원본](https://commons.wikimedia.org/wiki/File:Octopus_vulgaris_2.jpg), Albert Kok, 공개 자료
+  - 해파리: [원본](https://commons.wikimedia.org/wiki/File:Aurelia_aurita.jpg), 보름달물해파리, Jeanne Warner, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
+  - 바다거북: [원본](https://commons.wikimedia.org/wiki/File:Green_turtle_swimming_over_coral_reefs_in_Kona.jpg), Brocken Inaglory, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 해마: [원본](https://commons.wikimedia.org/wiki/File:Hippocampus_hystrix_%28Spiny_seahorse%29.jpg), Nick Hobgood, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 불가사리: [원본](https://commons.wikimedia.org/wiki/File:Fromia_monilis_%28Seastar%29.jpg), Nick Hobgood, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 산호: [원본](https://commons.wikimedia.org/wiki/File:Coral_Outcrop_Flynn_Reef.jpg), Toby Hudson, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 펭귄: [원본](https://commons.wikimedia.org/wiki/File:Aptenodytes_forsteri_-Snow_Hill_Island%2C_Antarctica_-adults_and_juvenile-8.jpg), 황제펭귄, Ian Duffy, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
+  - 씨앗: [원본](https://commons.wikimedia.org/wiki/File:Sunflower_seeds.jpg), 해바라기씨, ABF, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 뿌리: [원본](https://commons.wikimedia.org/wiki/File:Carrots.jpg), 당근, Medved, 공개 자료
+  - 줄기: [원본](https://commons.wikimedia.org/wiki/File:Bamboo_forest.jpg), 대나무, Kamakura, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 잎: [원본](https://commons.wikimedia.org/wiki/File:Leaf_1_web.jpg), Jon Sullivan, 공개 자료
+  - 꽃: [원본](https://commons.wikimedia.org/wiki/File:Tulip.jpg), 튤립, Nicolas Verdeille, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 열매: [원본](https://commons.wikimedia.org/wiki/File:Apples_on_tree.jpg), 사과, Éamonn Ó Muirí, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
+  - 민들레: [원본](https://commons.wikimedia.org/wiki/File:Dandelion_clock.jpg), Markus Bernet, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)
+  - 선인장: [원본](https://commons.wikimedia.org/wiki/File:Carnegiea_gigantea.jpg), Vlčice6, 공개 자료
+  - 파리지옥: [원본](https://commons.wikimedia.org/wiki/File:Dionaea_muscipula_trap.jpg), che, [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
 - 목소리: 이 기기의 한국어 음성
