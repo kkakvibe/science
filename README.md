@@ -1,16 +1,17 @@
 # 과학이랑 놀자!
 
-우주와 날씨, 지구를 카드와 놀이로 만나고 하늘 일기를 쓰는 과학 놀이예요. 과학을 좋아하는 어린이를 위해 만들었고, 학년에 묶지 않았어요. '놀자' 시리즈(음악·한자·퍼즐·계산·장기·영어·한글·지도·과학) 가운데 하나예요.
+우주와 날씨, 지구, 힘과 물질을 카드와 놀이로 만나고 하늘 일기를 쓰는 과학 놀이예요. 과학을 좋아하는 어린이를 위해 만들었고, 학년에 묶지 않았어요. '놀자' 시리즈(음악·한자·퍼즐·계산·장기·영어·한글·지도·과학) 가운데 하나예요.
 
 ## 할 수 있는 것
 
-- **과학 카드 110장:** 우주(태양계, 달, 별과 별자리, 우주 탐험)와 지구와 날씨(구름과 비, 계절과 낮밤, 땅속과 화산, 바다와 물). 카드마다 '만나기 → 알아보기 → 박사 되기' 세 깊이가 있어요.
+- **과학 카드 150장:** 우주(태양계, 달, 별과 별자리, 우주 탐험)와 지구와 날씨(구름과 비, 계절과 낮밤, 땅속과 화산, 바다와 물), 힘과 물질(힘과 움직임, 자석과 전기, 빛과 소리, 물질의 변화). 카드마다 '만나기 → 알아보기 → 박사 되기' 세 깊이가 있어요.
 - **오늘 밤 하늘:** 서울에서 보이는 달과 행성, 별자리를 날짜와 시각으로 셈해 보여 줘요. 고개를 돌리듯 끌어 보고, 진짜 하늘에서 본 것을 모아요. 인터넷이 없어도 돼요.
 - **행성 여행:** 지구에서 30cm 뛰는 힘으로 달과 행성에서 뛰면 얼마나 올라가는지 봐요.
 - **우주 놀이:** 하늘에서 찾기, 행성 차례 놓기, 크기 견주기, 달 모양 맞추기, 별자리 잇기, 무엇일까요?
 - **지구와 날씨 놀이:** 구름 이름 맞히기, 물의 여행, 지구 속 쌓기, 어떻게 할까?(날씨와 안전), 번개와 천둥, 무엇일까요?
+- **힘과 물질 놀이:** 시소 균형 맞추기, 썰매 밀기, 자석에 붙을까, 전구에 불 켜기, 빛과 그림자, 소리 만들기, 뜰까 가라앉을까, 얼고 녹고. 먼저 짐작하고, 화면에서 해 보고, 까닭을 들어요. 짐작이 틀려도 별이 줄지 않아요.
 - **하늘 일기:** 달력에 날마다 그날 밤의 달 모양이 나와요. 하늘과 바람, 따뜻하기, 한 줄을 적어요. 달 모양은 인터넷 없이 날짜로 셈해요.
-- **다시 풀기, 도감, 부모님 기록:** 하늘 친구 16명과 배지 247개를 모아요.
+- **다시 풀기, 도감, 부모님 기록:** 하늘 친구 16명과 배지 329개를 모아요.
 
 ## 설치하기
 
@@ -23,6 +24,7 @@
 ## 출처
 
 - 설명: 아래 기관의 자료와 맞춰 보며 새로 썼어요. NASA, 한국천문연구원 천문우주지식정보, 우주항공청·한국항공우주연구원 발표, 기상청, 국가유산청, 미국 지질조사국(USGS), 미국 해양대기청(NOAA)·국립기상청(NWS)
+- 힘과 물질: NASA, 미국 에너지정보청(EIA), 미국 에너지부, 미국 해양대기청(NOAA), 경기도 소방재난본부 감전 예방 수칙
 - 행성의 크기와 도는 시간: NASA 행성 자료표(Planetary Fact Sheet)
 - 행성의 자리: NASA 제트추진연구소(JPL)의 행성 궤도 근사 요소. 행성마다 끌어당기는 힘과 하루 길이, 기온: NASA 행성 자료표
 - 별자리의 별 자리와 밝기: d3-celestial (BSD-3-Clause, © 2015 Olaf Frohn)
@@ -112,4 +114,28 @@
   - 갯벌: [원본](https://commons.wikimedia.org/wiki/File:Gochang_tidal_flat_01.jpg), 고창 갯벌, 국가유산청, 공공누리 제1유형
   - 지하수: [원본](https://commons.wikimedia.org/wiki/File:Gartenpumpe_-_Handbetrieb.jpg), 물 펌프, Karbohut, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
   - 지진해일: [원본](https://commons.wikimedia.org/wiki/File:Tsunami_evacuation_route_sign_on_the_road%2C_Kamakura%2C_2016.jpg), 일본 가마쿠라의 대피 안내판, DimiTalen, CC0
+  - 힘: [원본](https://commons.wikimedia.org/wiki/File:Tug_of_war_2.jpg), 줄다리기, Ryan Child, 공개 자료
+  - 중력: [원본](https://commons.wikimedia.org/wiki/File:Red_Apple.jpg), Abhijit Tembhekar from Mumbai, India, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
+  - 마찰력: [원본](https://commons.wikimedia.org/wiki/File:Curling_Canada_Torino_2006.jpg), Bjarte Hetland, [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/)
+  - 빗면: [원본](https://commons.wikimedia.org/wiki/File:Playground_slide.jpg), 위키미디어 공용, 공개 자료
+  - 바퀴: [원본](https://commons.wikimedia.org/wiki/File:Bicycle_wheel.jpg), Dhodges at English Wikipedia, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 용수철: [원본](https://commons.wikimedia.org/wiki/File:Springs_009.jpg), 위키미디어 공용, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 나침반: [원본](https://commons.wikimedia.org/wiki/File:Kompas_Sofia.JPG), User:Bios~commonswiki, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 건전지: [원본](https://commons.wikimedia.org/wiki/File:Batteries_comparison_4%2C5_D_C_AA_AAA_AAAA_A23_9V_CR2032_LR44_matchstick-vertical.jpeg), Lead holder, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 전선: [원본](https://commons.wikimedia.org/wiki/File:Stranded_lamp_wire.jpg), Scott Ehardt, 공개 자료
+  - 돋보기: [원본](https://commons.wikimedia.org/wiki/File:Magnifying_glass2.jpg), Heptagon, 공개 자료
+  - 프리즘: [원본](https://commons.wikimedia.org/wiki/File:Light_dispersion_of_a_mercury-vapor_lamp_with_a_flint_glass_prism_IPNr%C2%B00125.jpg), D-Kuru, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 색깔: [원본](https://commons.wikimedia.org/wiki/File:Colouring_pencils.jpg), MichaelMaggs, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 소리굽쇠: [원본](https://commons.wikimedia.org/wiki/File:Tuning_fork_on_resonator.jpg), Brian0918 at English Wikipedia, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 기타: [원본](https://commons.wikimedia.org/wiki/File:Acoustic_guitar.jpg), Massimo Giuliani, 공개 자료
+  - 고체: [원본](https://commons.wikimedia.org/wiki/File:Ice_cubes_openphoto.jpg), Darren Hester, [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
+  - 액체: [원본](https://commons.wikimedia.org/wiki/File:Glass_of_milk.jpg), Santeri Viinamäki, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 기체: [원본](https://commons.wikimedia.org/wiki/File:Reflection_in_a_soap_bubble_edit.jpg), Brocken Inaglory. The image was edited by user:Alvesgaspar, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 소금물: [원본](https://commons.wikimedia.org/wiki/File:Marakkanam_Salt_Pans.JPG), 인도의 염전, Dey.sandip, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+  - 열기구: [원본](https://commons.wikimedia.org/wiki/File:2006_Ojiya_balloon_festival_011.jpg), Kropsoq, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 녹: [원본](https://commons.wikimedia.org/wiki/File:RustyChainEdit1.jpg), Marlith, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 도르래: [원본](https://commons.wikimedia.org/wiki/File:Pulley.jpg), Hans Hillewaert, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 무게중심: [원본](https://commons.wikimedia.org/wiki/File:Rock_balancing_%28Counter_Balance%29.jpg), Leandro Inocencio, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 전자석: [원본](https://commons.wikimedia.org/wiki/File:Industrial_lifting_magnet.jpg), 고철을 옮기는 전자석, Cyril Methodius Jansky, 공개 자료
+  - 부력: [원본](https://commons.wikimedia.org/wiki/File:Dead_sea_newspaper.jpg), 사해에 떠 있는 사람, Pete, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
 - 목소리: 이 기기의 한국어 음성
