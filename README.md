@@ -37,7 +37,8 @@
 - 행성의 자리: NASA 제트추진연구소(JPL)의 행성 궤도 근사 요소. 행성마다 끌어당기는 힘과 하루 길이, 기온: NASA 행성 자료표
 - 별자리 88: 국제천문연맹(IAU)의 별자리 이름과 넓이, 한국천문연구원의 별자리 이름과 계절, NASA 허블 메시에 목록, 스카이 앤드 텔레스코프의 밝기가 바뀌는 별 안내. 계절은 서울에서 밤 9시쯤 보이는 때를 셈해 맞췄어요. 신화는 전해 오는 이야기예요.
 - 별자리의 별 자리와 밝기: d3-celestial (BSD-3-Clause, © 2015 Olaf Frohn)
-- 그림: Noto Emoji (OFL)
+- 그림: Noto Emoji, © Google (Apache 2.0)
+- 사용 조건 글은 `licenses/`에 있고, 앱에서는 **부모님 → 설정 → 앱 정보 → 출처와 사용 조건**에서 볼 수 있어요
 - 사진 (크기를 줄이고 잘랐어요. 고친 사진도 같은 이용 조건을 따라요)
   - 달: [원본](https://commons.wikimedia.org/wiki/File:FullMoon2010.jpg), Gregory H. Revera, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
   - 수성: NASA/JHUAPL/ASU, 공개 자료
@@ -67,11 +68,11 @@
   - 블랙홀: [원본](https://commons.wikimedia.org/wiki/File:Black_hole_-_Messier_87_crop_max_res.jpg), M87 블랙홀, EHT 공동 연구단, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
   - 구름: [원본](https://commons.wikimedia.org/wiki/File:Clouds_over_the_Atlantic_Ocean.jpg), Tiago Fioreze, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
   - 새털구름: [원본](https://commons.wikimedia.org/wiki/File:CirrusField-color.jpg), PiccoloNamek, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
-  - 양떼구름: [원본](https://commons.wikimedia.org/wiki/File:Altocumulus1.jpg), 위키미디어 공용, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 양떼구름: [원본](https://commons.wikimedia.org/wiki/File:Altocumulus1.jpg), Fir0002, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
   - 뭉게구름: [원본](https://commons.wikimedia.org/wiki/File:GoldenMedows.jpg), PiccoloNamek, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
-  - 소나기구름: [원본](https://commons.wikimedia.org/wiki/File:Big_Cumulonimbus.JPG), 위키미디어 공용, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
-  - 비구름: [원본](https://commons.wikimedia.org/wiki/File:Ns1.jpg), 위키미디어 공용, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
-  - 안개구름: [원본](https://commons.wikimedia.org/wiki/File:St1.jpg), 위키미디어 공용, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 소나기구름: [원본](https://commons.wikimedia.org/wiki/File:Big_Cumulonimbus.JPG), Simon Eugster, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 비구름: [원본](https://commons.wikimedia.org/wiki/File:Ns1.jpg), Simon Eugster, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 안개구름: [원본](https://commons.wikimedia.org/wiki/File:St1.jpg), Simon Eugster, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
   - 햇무리구름: [원본](https://commons.wikimedia.org/wiki/File:Sun_halo.jpg), Hush, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
   - 비: [원본](https://commons.wikimedia.org/wiki/File:22_Regen_ubt.jpeg), Tomasz Sienicki, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
   - 눈: [원본](https://commons.wikimedia.org/wiki/File:Snowflake_macro_photography_1.jpg), Alexey Kljatov, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
@@ -93,7 +94,7 @@
   - 마그마와 용암: [원본](https://commons.wikimedia.org/wiki/File:Pahoeoe_fountain_original.jpg), J. D. Griggs, USGS, 공개 자료
   - 온천: [원본](https://commons.wikimedia.org/wiki/File:Grand_prismatic_spring.jpg), 미국 옐로스톤, Jim Peaco, NPS, 공개 자료
   - 현무암: [원본](https://commons.wikimedia.org/wiki/File:BasaltUSGOV.jpg), USGS, 공개 자료
-  - 화강암: [원본](https://commons.wikimedia.org/wiki/File:Granite.jpg), 위키미디어 공용, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)
+  - 화강암: [원본](https://commons.wikimedia.org/wiki/File:Granite.jpg), Eurico Zimbres (FGEL/UERJ), [CC BY-SA 2.0 br](https://creativecommons.org/licenses/by-sa/2.0/br/)
   - 퇴적암: [원본](https://commons.wikimedia.org/wiki/File:SEUtahStrat.JPG), 미국 유타, Matt Affolter, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
   - 공룡: [원본](https://commons.wikimedia.org/wiki/File:Sues_skeleton.jpg), 티라노사우루스 화석 ‘수’, Connie Ma, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)
   - 석회동굴: [원본](https://commons.wikimedia.org/wiki/File:Luray_Caverns.jpg), Tylerstar23, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
@@ -104,7 +105,7 @@
   - 수증기: [원본](https://commons.wikimedia.org/wiki/File:Boiling_water.jpg), GRAN, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
   - 강: [원본](https://commons.wikimedia.org/wiki/File:Meandering_river_aerial_photography.jpg), Steve Hillebrand, USFWS, 공개 자료
   - 빙하: [원본](https://commons.wikimedia.org/wiki/File:Perito_Moreno_Glacier_Patagonia_Argentina_Luca_Galuzzi_2005.JPG), 아르헨티나 페리토 모레노 빙하, Luca Galuzzi, [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
-  - 깊은 바다: [원본](https://commons.wikimedia.org/wiki/File:Humpback_anglerfish.png), 혹등아귀 그림, 위키미디어 공용, 공개 자료
+  - 깊은 바다: [원본](https://commons.wikimedia.org/wiki/File:Humpback_anglerfish.png), 혹등아귀 그림, 아우구스트 브라우어 책(1906)의 그림, 공개 자료
   - 바다: [원본](https://commons.wikimedia.org/wiki/File:Pacific_Ocean.jpg), Ignacio1800, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
   - 별: [원본](https://commons.wikimedia.org/wiki/File:Pleiades_large.jpg), 좀생이별, NASA, ESA, AURA/Caltech, 공개 자료
   - 아르테미스 2호: [원본](https://commons.wikimedia.org/wiki/File:Artemis_II_Launch_%28cropped%29.jpg), NASA, 공개 자료
@@ -128,7 +129,7 @@
   - 마찰력: [원본](https://commons.wikimedia.org/wiki/File:Curling_Canada_Torino_2006.jpg), Bjarte Hetland, [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/)
   - 빗면: [원본](https://commons.wikimedia.org/wiki/File:Playground_and_slide.jpg), 미끄럼틀, Pedrito14141, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
   - 바퀴: [원본](https://commons.wikimedia.org/wiki/File:Bicycle_wheel.jpg), Dhodges at English Wikipedia, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
-  - 용수철: [원본](https://commons.wikimedia.org/wiki/File:Springs_009.jpg), 위키미디어 공용, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 용수철: [원본](https://commons.wikimedia.org/wiki/File:Springs_009.jpg), Renard (영어 위키백과), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
   - 나침반: [원본](https://commons.wikimedia.org/wiki/File:Kompas_Sofia.JPG), User:Bios~commonswiki, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
   - 건전지: [원본](https://commons.wikimedia.org/wiki/File:Batteries_comparison_4%2C5_D_C_AA_AAA_AAAA_A23_9V_CR2032_LR44_matchstick-vertical.jpeg), Lead holder, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
   - 전선: [원본](https://commons.wikimedia.org/wiki/File:Stranded_lamp_wire.jpg), Scott Ehardt, 공개 자료
