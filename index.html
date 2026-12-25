@@ -619,7 +619,7 @@ html body .st-b{padding-bottom:3px!important}html body .st-b>button:not([hidden]
 <div id="toast" role="status" hidden></div>
 <script>
 'use strict';
-const VERSION = 'v26.12.25.13.22';
+const VERSION = 'v26.12.25.16.24';
 // 씨앗이 같으면 같은 차례
 function seeded(seed) {
   let h = 1779033703 ^ String(seed).length;
@@ -1282,8 +1282,9 @@ const mix = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j 
 const uniq = a => [...new Set(a)];
 const lvl = id => P.wd[id] || 0;
 // 덜 익힌 것부터, 처음 보는 것은 차례대로 조금씩
+let JUST = []; // 바로 앞 판의 문제. '한 판 더'에 같은 문제가 또 나오지 않게 뒤로 미뤄요
 function chooseIds(ids, n) {
-  return ids.map((id, i) => [id, (id in P.wd ? lvl(id) : .7 + 2.6 * i / ids.length) + Math.random() * .9]).sort((a, b) => a[1] - b[1]).slice(0, n).map(x => x[0]);
+  return ids.map((id, i) => [id, (id in P.wd ? lvl(id) : .7 + 2.6 * i / ids.length) + Math.random() * .9 + (JUST.some(q => q.id === id) ? 9 : 0)]).sort((a, b) => a[1] - b[1]).slice(0, n).map(x => x[0]);
 }
 const poolOf = g => WHATS.includes(g) ? ALL.filter(id => whatOf(WD[id].st) === g && hasPic(id) && !PHASE[id] && !WD[id].sh) : g === 'size' ? Object.keys(DIA) : g === 'moon' ? PHASES : g === 'con' ? CONS : g === 'find' ? findPool() : g === 'cloud' ? CLOUDS : g === 'pack' ? Object.keys(PACK) : g === 'bolt' ? range(5, () => '번개와 천둥') : ALL;
 // 같은 놀이에 섞으면 헷갈리는 짝. 보기에 함께 넣지 않아요
@@ -1312,7 +1313,7 @@ function startRound(st, k, x) {
   else if (SEQ[k]) { st = GST[k]; const S = SEQ[k]; qs = S.l.map(([id], i) => ({ g: 'seq', k, id, first: !i, miss: 0, out: [], done: false })).concat((S.quiz ? mix(S.quiz).slice(0, 3) : []).map((id, i) => newQ('clue', id, i))); more.tray = mix(S.l.map(x => x[0])); }
   else if (LAB[k]) { st = GST[k]; qs = labPick(k); }
   else { st = GST[k]; if (k === 'find') skySet(1, true); qs = chooseIds(poolOf(k), ROUND).map((id, i) => newQ(k, id, i)); if (WHATS.includes(k)) st = WD[qs[0].id].st; }
-  GR = { st, k, qs, i: 0, at: Date.now(), ...more }; P.gk = k; hush(); go('game'); saveP(); askQ();
+  GR = { st, k, qs, i: 0, at: Date.now(), ...more }; JUST = qs; P.gk = k; hush(); go('game'); saveP(); askQ();
 }
 const qNow = () => GR.qs[GR.i];
 const askQ = () => speak(askOf(qNow()));
@@ -2300,7 +2301,7 @@ const WONDER2 = [['새는 정말 공룡의 후손일까?', '벨로키랍토르',
 const LABS = Object.keys(LAB);
 function labQ(k, j) { const v = LAB[k].v[j], q = { g: k, id: v.c, v: k === 'seesaw' ? { ...v, n: v.nn } : v, j, opts: v.o.map(x => x[0]), miss: 0, out: [], done: false, ph: 0, pick: -1, now: -1, was: -1, seen: [] }; q.ans = q.opts[k === 'seesaw' ? v.ans : v.n]; return q; }
 // 처음에는 앞에서부터 차례로, 다 해 본 뒤에는 섞어서
-function labPick(k) { const n = LAB[k].v.length, r = P.cnt.k[k] || 0, l = range(n, i => i); return (r * ROUND < n ? range(ROUND, i => (r * ROUND + i) % n) : mix(l).slice(0, ROUND)).map(j => labQ(k, j)); }
+function labPick(k) { const was = j => JUST.some(q => q.g === k && q.j === j) ? 1 : 0, n = LAB[k].v.length, r = P.cnt.k[k] || 0, l = range(n, i => i); return (r * ROUND < n ? range(ROUND, i => (r * ROUND + i) % n) : mix(l).sort((a, b) => was(a) - was(b)).slice(0, ROUND)).map(j => labQ(k, j)); }
 const STEP3 = ['어떻게 될까?', '해 보기', '왜 그럴까?'], tagless = s => s.replace(/<[^>]+>/g, '');
 function labBody(q) {
   const L = LAB[q.g], v = q.v, ai = q.opts.indexOf(q.ans), todo = v.m === 'all' ? q.opts.length - q.seen.length : 0, go = v.b || L.b;
@@ -2560,7 +2561,7 @@ function vReward() {
     <div class="rpCoach"><div class="rpW">${uniq(g.qs.map(q => q.id)).map(id => `<button class="${wrong.some(q => q.id === id) ? 'no' : ''}" data-act="r-hear" data-id="${esc(id)}">${thumb(id)}${esc(id)}</button>`).join('')}</div><div><b>${notes[0]}</b>${notes.slice(1).map(t => `<small>${t}</small>`).join('')}</div></div>
     <div class="nzwl"><b>다음 도장까지 ⭐ ${P.wallet} / ${rate}</b><span aria-hidden="true">${range(rate, i => `<i class="${i < P.wallet ? '' : 'no'}">${STAR(24)}</i>`).join('')}</span></div>
     ${got.length ? `<details class="nzgf" open><summary><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 13l-2 9 4-2 3 3 3-3 4 2-2-9z" fill="#d98a1f"/><circle cx="12" cy="9" r="8" fill="#ffcd45"/><circle cx="12" cy="9" r="5.2" fill="#fff3c4"/></svg><span>${r.newFriends.length ? '새 도장을 받았어요' : '선물을 받았어요'}</span><b>보기 ›</b></summary>${got.join('')}</details>` : ''}${resultBadges(r.newBadges)}
-    <div class="rpActions">${g.k === 're' && !P.retry.length ? `${stB}${bk}` : `${bk}${stB}<button data-act="again">한 판 더</button>`}</div></div></div>${tabs()}`;
+    <div class="rpActions">${g.k === 're' && !P.retry.length ? `${stB}${bk}` : `${bk}${stB}<button data-act="again">${SEQ[g.k] || g.k === 'moon' || lab?.v.length <= ROUND ? '다시 해 보기' : '한 판 더'}</button>`}</div></div></div>${tabs()}`;
 }
 
 /* --- 사람 --- */
