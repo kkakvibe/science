@@ -33,6 +33,7 @@
 - 동물과 식물: 런던 자연사박물관, 미국 자연사박물관, 스미스소니언, 미국 해양대기청(NOAA), 미국 농무부 산림청, 미국 식물원, 농촌진흥청, 국가유산청
 - 행성의 크기와 도는 시간: NASA 행성 자료표(Planetary Fact Sheet)
 - 행성의 자리: NASA 제트추진연구소(JPL)의 행성 궤도 근사 요소. 행성마다 끌어당기는 힘과 하루 길이, 기온: NASA 행성 자료표
+- 별자리 88: 국제천문연맹(IAU)의 별자리 이름과 넓이, 한국천문연구원의 별자리 이름과 계절, NASA 허블 메시에 목록, 스카이 앤드 텔레스코프의 밝기가 바뀌는 별 안내. 계절은 서울에서 밤 9시쯤 보이는 때를 셈해 맞췄어요. 신화는 전해 오는 이야기예요.
 - 별자리의 별 자리와 밝기: d3-celestial (BSD-3-Clause, © 2015 Olaf Frohn)
 - 그림: Noto Emoji (OFL)
 - 사진 (크기를 줄이고 잘랐어요. 고친 사진도 같은 이용 조건을 따라요)
@@ -44,7 +45,7 @@
   - 목성: NASA, ESA, A. Simon, 공개 자료
   - 토성: NASA/JPL/Space Science Institute, 공개 자료
   - 천왕성: NASA/JPL-Caltech, 공개 자료
-  - 해왕성: NASA, 공개 자료
+  - 해왕성: [원본](https://commons.wikimedia.org/wiki/File:Neptune_Voyager2_color_calibrated.png), 보이저 2호 사진의 색을 실제에 가깝게 맞춘 것, NASA, 보이저 2호, Ardenau4, [CC0](https://creativecommons.org/publicdomain/zero/1.0/)
   - 명왕성: [원본](https://commons.wikimedia.org/wiki/File:Pluto_in_True_Color_-_High-Res.jpg), NASA/JHUAPL/SwRI, 공개 자료
   - 소행성: [원본](https://commons.wikimedia.org/wiki/File:Bennu_mosaic_OSIRIS-REx_%28square%29.png), 베누, NASA/Goddard/애리조나 대학교, 공개 자료
   - 혜성: [원본](https://commons.wikimedia.org/wiki/File:Comet-Hale-Bopp-29-03-1997_hires_adj.jpg), Philipp Salzgeber, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)
@@ -130,7 +131,7 @@
   - 건전지: [원본](https://commons.wikimedia.org/wiki/File:Batteries_comparison_4%2C5_D_C_AA_AAA_AAAA_A23_9V_CR2032_LR44_matchstick-vertical.jpeg), Lead holder, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
   - 전선: [원본](https://commons.wikimedia.org/wiki/File:Stranded_lamp_wire.jpg), Scott Ehardt, 공개 자료
   - 돋보기: [원본](https://commons.wikimedia.org/wiki/File:Magnifying_glass2.jpg), Heptagon, 공개 자료
-  - 프리즘: [원본](https://commons.wikimedia.org/wiki/File:Light_dispersion_of_a_mercury-vapor_lamp_with_a_flint_glass_prism_IPNr%C2%B00125.jpg), D-Kuru, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 프리즘: [원본](https://commons.wikimedia.org/wiki/File:Sunlight_Spectrum.JPG), 프리즘을 지난 햇빛, Maxim Bilovitskiy, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
   - 색깔: [원본](https://commons.wikimedia.org/wiki/File:Colouring_pencils.jpg), MichaelMaggs, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
   - 소리굽쇠: [원본](https://commons.wikimedia.org/wiki/File:Tuning_fork_on_resonator.jpg), Brian0918 at English Wikipedia, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
   - 기타: [원본](https://commons.wikimedia.org/wiki/File:Acoustic_guitar.jpg), Massimo Giuliani, 공개 자료
