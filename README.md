@@ -14,6 +14,8 @@
 - **몸속 지도:** 몸 그림을 눌러 뼈와 몸속, 감각 기관 22곳이 어디에 있는지 알아봐요.
 - **우리 몸 놀이:** 뼈 맞추기, 팔 굽혔다 펴기, 심장과 숨, 음식이 가는 길, 눈은 어떻게 볼까, 착시 그림, 이가 하는 일, 세균 막기, 무엇일까요?
 - **동물과 식물 놀이:** 공룡 탐정, 곤충 살펴보기, 나비의 한살이, 바다 동물의 비밀, 식물 키우기, 씨앗의 한살이, 씨앗의 여행, 무엇일까요?
+- **함께 보기:** 카드마다 이어지는 카드 두 장과 이어지는 까닭을 보여 줘요. (카드 242장)
+- **과학 놀이:** 놀이를 다섯 분야로 모아 뒀어요. 틀린 문제가 있으면 맨 위에 '다시 풀기'가 나와요.
 - **하늘 일기:** 달력에 날마다 그날 밤의 달 모양이 나와요. 하늘과 바람, 따뜻하기, 한 줄을 적어요. 달 모양은 인터넷 없이 날짜로 셈해요.
 - **다시 풀기, 도감, 부모님 기록:** 하늘 친구 16명과 배지 490개를 모아요.
 
@@ -82,7 +84,7 @@
   - 태풍: [원본](https://commons.wikimedia.org/wiki/File:Haiyan_Nov_7_2013_1345Z.png), 2013년 태풍 하이옌, NASA, 공개 자료
   - 계절: [원본](https://commons.wikimedia.org/wiki/File:Four_seasons.jpg), Predavatel, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
   - 여름: [원본](https://commons.wikimedia.org/wiki/File:Sunflowers.jpg), Bruce Fritz, USDA, 공개 자료
-  - 가을: [원본](https://commons.wikimedia.org/wiki/File:Naejangsan.jpg), 내장산, IloveU4ever, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 가을: [원본](https://commons.wikimedia.org/wiki/File:Naejangsan_Pavilion_2.jpg), 내장산, Tung Thanh Dang, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
   - 동지: [원본](https://commons.wikimedia.org/wiki/File:Patjuk.jpg), 팥죽, wizdata, CC0
   - 노을: [원본](https://commons.wikimedia.org/wiki/File:Sunset_2007-1.jpg), Alvesgaspar, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
   - 그림자: [원본](https://commons.wikimedia.org/wiki/File:Seoul-Gyeongbokgung-Sundial-02.jpg), 해시계 앙부일구, Bernat, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)
@@ -95,7 +97,7 @@
   - 퇴적암: [원본](https://commons.wikimedia.org/wiki/File:SEUtahStrat.JPG), 미국 유타, Matt Affolter, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
   - 공룡: [원본](https://commons.wikimedia.org/wiki/File:Sues_skeleton.jpg), 티라노사우루스 화석 ‘수’, Connie Ma, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)
   - 석회동굴: [원본](https://commons.wikimedia.org/wiki/File:Luray_Caverns.jpg), Tylerstar23, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
-  - 주상절리: [원본](https://commons.wikimedia.org/wiki/File:Giant%27s_Causeway_%2814%29.JPG), 북아일랜드 자이언츠 코즈웨이, Chmee2, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+  - 주상절리: [원본](https://commons.wikimedia.org/wiki/File:%EC%A0%9C%EC%A3%BC_%EC%A4%91%EB%AC%B8%EB%8C%80%ED%8F%AC%ED%95%B4%EC%95%88%EC%A3%BC%EC%83%81%EC%A0%88%EB%A6%AC%EB%8C%80_%28Jeju_Jungmun_Daepo_Jusangjeolli_Cliff%29.jpg), 제주 중문, Marcella Astrid, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
   - 파도: [원본](https://commons.wikimedia.org/wiki/File:Mavericks_Surf_Contest_2010b.jpg), Shalom Jacobovitz, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
   - 썰물: [원본](https://commons.wikimedia.org/wiki/File:Low_tide.jpg), Jon Sullivan, 공개 자료
   - 얼음: [원본](https://commons.wikimedia.org/wiki/File:Icicle.jpg), Takkk, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
@@ -111,10 +113,10 @@
   - 우주복: [원본](https://commons.wikimedia.org/wiki/File:Extravehicular_Mobility_Unit_%28EMU%29_spacesuit_at_National_Air_and_Space_Museum.jpg), 미국 우주복 EMU, Chrismofer, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
   - 낮과 밤: [원본](https://commons.wikimedia.org/wiki/File:Twilight_terminator_-_Earth_Daylight%2C_Twilight_and_Night.jpg), Dominic Alves, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
   - 춘분과 추분: [원본](https://commons.wikimedia.org/wiki/File:Seeing_Equinoxes_and_Solstices_from_Space_%286174784751%29.jpg), NASA, 공개 자료
-  - 봄: [원본](https://commons.wikimedia.org/wiki/File:Korean_Cherry_Blossoms_in_Ansan.jpg), 안산, Ken Eckert, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+  - 봄: [원본](https://commons.wikimedia.org/wiki/File:Jinhae%28%E9%8E%AE%E6%B5%B7%29_Cherry_Blossom_%286930760068%29.jpg), 진해 벚꽃, Sam Ng, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)
   - 겨울: [원본](https://commons.wikimedia.org/wiki/File:%EA%B2%BD%EB%B3%B5%EA%B6%81_%EC%82%AC%EC%A0%95%EC%A0%84_%EC%84%A4%EA%B2%BD.jpg), 경복궁, 국가유산청, 공공누리 제1유형
   - 파란 하늘: [원본](https://commons.wikimedia.org/wiki/File:Lush_Green_Field_Under_Clear_Blue_Sky.jpg), Gipabi85, CC0
-  - 화석: [원본](https://commons.wikimedia.org/wiki/File:Polished_fossil_ammonite_01.jpg), Amir Ali Iranshahi 3, CC0
+  - 화석: [원본](https://commons.wikimedia.org/wiki/File:2013-03-03_09-46-46-trilobite-7f.jpg), 삼엽충 화석, Thomas Bresson, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
   - 지진: [원본](https://commons.wikimedia.org/wiki/File:Earthquake_crack_in_a_small_road_between_rice_paddies.jpg), hanonimas, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
   - 밀물: [원본](https://commons.wikimedia.org/wiki/File:High_tide_at_Avoch_-_geograph.org.uk_-_7751683.jpg), Bill Harrison, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)
   - 우주인: [원본](https://commons.wikimedia.org/wiki/File:Bruce_McCandless_II_during_EVA_in_1984.jpg), 브루스 매캔들리스, NASA, 공개 자료
@@ -124,7 +126,7 @@
   - 힘: [원본](https://commons.wikimedia.org/wiki/File:Tug_of_war_2.jpg), 줄다리기, Ryan Child, 공개 자료
   - 중력: [원본](https://commons.wikimedia.org/wiki/File:Red_Apple.jpg), Abhijit Tembhekar from Mumbai, India, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
   - 마찰력: [원본](https://commons.wikimedia.org/wiki/File:Curling_Canada_Torino_2006.jpg), Bjarte Hetland, [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/)
-  - 빗면: [원본](https://commons.wikimedia.org/wiki/File:Playground_slide.jpg), 위키미디어 공용, 공개 자료
+  - 빗면: [원본](https://commons.wikimedia.org/wiki/File:Playground_and_slide.jpg), 미끄럼틀, Pedrito14141, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
   - 바퀴: [원본](https://commons.wikimedia.org/wiki/File:Bicycle_wheel.jpg), Dhodges at English Wikipedia, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
   - 용수철: [원본](https://commons.wikimedia.org/wiki/File:Springs_009.jpg), 위키미디어 공용, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
   - 나침반: [원본](https://commons.wikimedia.org/wiki/File:Kompas_Sofia.JPG), User:Bios~commonswiki, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
@@ -165,8 +167,8 @@
   - 안킬로사우루스: [원본](https://commons.wikimedia.org/wiki/File:Euoplocephalus.jpg), 에우오플로케팔루스 모형, Elekes Andor, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
   - 파라사우롤로푸스: [원본](https://commons.wikimedia.org/wiki/File:Parasaurolophus_cyrtocristatus.jpg), Lisa Andres, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
   - 스피노사우루스: [원본](https://commons.wikimedia.org/wiki/File:Spinosaurus_skeleton.jpg), Kabacchi, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
-  - 프테라노돈: [원본](https://commons.wikimedia.org/wiki/File:Pteranodon_longiceps.jpg), Son of Groucho, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
-  - 공룡 발자국: [원본](https://commons.wikimedia.org/wiki/File:Dinosaur_Ridge_tracks.JPG), 미국 공룡 능선, Footwarrior, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+  - 프테라노돈: [원본](https://commons.wikimedia.org/wiki/File:Pteranodon_longiceps_skeleton.jpg), Mira Mechtley, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)
+  - 공룡 발자국: [원본](https://commons.wikimedia.org/wiki/File:%EC%88%98%EA%B0%81%EB%A5%98_%EB%B0%9C%EC%9E%90%EA%B5%AD.jpg), 전남 화순 서유리, 국가유산청, [공공누리 제1유형](https://www.kogl.or.kr/info/licenseType1.do)
   - 개미: [원본](https://commons.wikimedia.org/wiki/File:Ants_eating_fruit.jpg), Zainichi Gaikokujin, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
   - 꿀벌: [원본](https://commons.wikimedia.org/wiki/File:Apis_mellifera_Western_honey_bee.jpg), Andreas Trepte, [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)
   - 나비: [원본](https://commons.wikimedia.org/wiki/File:Papilio_machaon.jpg), Adrian198cm, 공개 자료
@@ -177,7 +179,7 @@
   - 장수풍뎅이: [원본](https://commons.wikimedia.org/wiki/File:Allomyrina_dichotoma.jpg), 왼쪽이 수컷, Andrey Butko, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
   - 거미: [원본](https://commons.wikimedia.org/wiki/File:Argiope_bruennichi_01.jpg), 긴호랑거미, Hamon jp, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
   - 대왕고래: [원본](https://commons.wikimedia.org/wiki/File:Anim1754_-_Flickr_-_NOAA_Photo_Library.jpg), NOAA Photo Library, 공개 자료
-  - 돌고래: [원본](https://commons.wikimedia.org/wiki/File:Tursiops_truncatus_01.jpg), NASA, 공개 자료
+  - 돌고래: [원본](https://commons.wikimedia.org/wiki/File:010_Atlantic_bottlenose_dolphin_jumping_at_Pelican_point_Photo_by_Giles_Laurent.jpg), Giles Laurent, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
   - 상어: [원본](https://commons.wikimedia.org/wiki/File:White_shark.jpg), 백상아리, Terry Goss, [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/)
   - 문어: [원본](https://commons.wikimedia.org/wiki/File:Octopus_vulgaris_2.jpg), Albert Kok, 공개 자료
   - 해파리: [원본](https://commons.wikimedia.org/wiki/File:Aurelia_aurita.jpg), 보름달물해파리, Jeanne Warner, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
