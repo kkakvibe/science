@@ -587,6 +587,7 @@ html body .st-b{padding-bottom:3px!important}html body .st-b>button:not([hidden]
 .fd{animation:lfd .5s both}@keyframes lfd{from{opacity:0}}.gr{animation:lfd 1.3s both}.el{animation:lel .7s infinite alternate}@keyframes lel{to{opacity:.25}}.bb{animation:lbb 1.2s infinite}@keyframes lbb{to{transform:translateY(-60px);opacity:0}}.vib{animation:lvb .07s 16 alternate}@keyframes lvb{from{transform:translateY(-3px)}to{transform:translateY(3px)}}.still :is(.go,.gs,.gh,.gt,.sp,.gd,.gf,.fd,.gr,.vib){animation:none}
 @media(max-width:699px),(orientation:portrait){.gm.lb{display:flex;flex-direction:column;gap:calc(8*var(--px))}.gm.lb>.stage.lst{flex:1 0 auto;height:auto;min-height:calc(240*var(--px))}.gm.lb>.rgt{flex:none;gap:calc(9*var(--px))}.stp span{font-size:calc(14*var(--px));padding:calc(7*var(--px)) 2px}.lop{flex:none}.lop.n4,.lop.n3:not(.pi),.lop.n2:not(.pi),.lop.n3.pi{grid-template-columns:repeat(var(--n),minmax(0,1fr))}.lop.n2{--n:2}.lop.n3{--n:3}.lop.n4{--n:4}.lop b{font-size:calc(15.5*var(--px))}.lop svg,.lop .pic{width:calc(40*var(--px));height:calc(40*var(--px))}.lmm{font-size:calc(16.5*var(--px));padding:calc(9*var(--px)) calc(13*var(--px))}.lmm small{font-size:calc(14.5*var(--px));display:inline;margin-left:8px}.lwn{font-size:calc(14.5*var(--px))}}
 @media(max-width:699px),(orientation:portrait){.gm.lb>.stage.lst:has(~.rgt .aftp){min-height:calc(185*var(--px))}.gm.lb .aftp .why{font-size:calc(17*var(--px))}.gm.lb .aftp .why>b{font-size:calc(18*var(--px))}.gm.lb .aftp{padding:calc(9*var(--px)) calc(13*var(--px))}}
+@media(max-width:480px) and (orientation:portrait){.gm.lb:has(.aftp)>.stp{display:none}.gm.lb>.stage.lst:has(~.rgt .aftp){min-height:calc(130*var(--px))}.gm.lb .rgt:has(.aftp)>.next{position:sticky;bottom:calc(4*var(--px));z-index:2}}
 @media(orientation:landscape) and (max-height:560px){.gm.lb{display:grid;grid-template-rows:minmax(0,1fr)}.stp{display:none}.gm.lb>.stage.lst,.gm.lb>.stage.lst:has(~.rgt .aftp){min-height:calc(165*var(--px))}.gm.lb .aftp .why,.gm.lb .aftp .why>b{font-size:calc(15.5*var(--px))}.gm.lb .rgt{gap:calc(6*var(--px))}.gm.lb .aftp,.lmm{padding:calc(6*var(--px)) calc(11*var(--px))}.lop{gap:calc(5*var(--px))}.lop{flex:1}.lop button{min-height:calc(36*var(--px))}.lop svg,.lop .pic{width:calc(28*var(--px));height:calc(28*var(--px))}.lop b{font-size:calc(15*var(--px))}.lop.n3:not(.pi),.lop.n2:not(.pi){grid-template-columns:1fr}.lop.n4{grid-template-columns:1fr 1fr}}
 /* 첫 화면: 왼쪽 세로 탭(분야), 오른쪽 위 띠(오늘의 달·날씨·궁금증), 주제와 놀이. 세로 화면과 낮은 화면은 탭이 맨 위 가로줄 */
 .e.hm2{display:grid;grid-template-columns:calc(196*var(--px)) minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);gap:calc(11*var(--px)) calc(16*var(--px))}
@@ -664,7 +665,7 @@ html body .st-b{padding-bottom:3px!important}html body .st-b>button:not([hidden]
 <div id="toast" role="status" hidden></div>
 <script>
 'use strict';
-const VERSION = 'v26.12.26.03.36';
+const VERSION = 'v26.12.26.09.30';
 // 씨앗이 같으면 같은 차례
 function seeded(seed) {
   let h = 1779033703 ^ String(seed).length;
@@ -2596,14 +2597,14 @@ Object.assign(LAB, {
 });
 const WONDER2 = [['새는 정말 공룡의 후손일까?', '벨로키랍토르', 'bird'], ['거미는 왜 곤충이 아닐까?', '거미', 'spider'], ['고래는 왜 물 위로 올라올까?', '돌고래', 'whale'], ['민들레 씨앗은 어디로 갈까?', '민들레', '솜털씨'], ['꿀벌은 왜 춤을 출까?', '꿀벌', 'bee'], ['문어는 어떻게 숨을까?', '문어', 'octopus'], ['식물은 무엇을 먹고 자랄까?', '잎', 'herb'], ['애벌레는 어떻게 나비가 될까?', '번데기', '번데기'], ['펭귄은 왜 꼭 붙어 서 있을까?', '펭귄', 'penguin'], ['선인장에는 왜 가시가 있을까?', '선인장', 'cactus'], ['개미는 어떻게 길을 찾을까?', '개미', 'ant'], ['꽃은 왜 예쁜 색일까?', '꽃', 'tulip'], ['가장 큰 동물은 누구일까?', '대왕고래', 'bluewhale'], ['공룡의 소리는 어땠을까?', '파라사우롤로푸스', 'trex']];
 const LABS = Object.keys(LAB);
-function labQ(k, j) { const v = LAB[k].v[j], q = { g: k, id: v.c, v: k === 'seesaw' ? { ...v, n: v.nn } : v, j, opts: v.o.map(x => x[0]), miss: 0, out: [], done: false, ph: 0, pick: -1, now: -1, was: -1, seen: [] }; q.ans = q.opts[k === 'seesaw' ? v.ans : v.n]; return q; }
+function labQ(k, j) { const v = LAB[k].v[j], q = { g: k, id: v.c, v: k === 'seesaw' ? { ...v, n: v.nn } : v, j, opts: v.o.map(x => x[0]), miss: 0, out: [], done: false, ph: 0, pick: -1, now: -1, was: -1, seen: [] }; q.od = range(v.o.length, i => i); if (v.m === 'see' && !v.o.some(x => /^(\d번|위쪽|왼쪽)/.test(x[0]))) q.od = mix(q.od); /* 답 자리가 치우치지 않게. 그림 속 자리를 묻는 문제는 그대로 */ q.ans = q.opts[k === 'seesaw' ? v.ans : v.n]; return q; }
 // 처음에는 앞에서부터 차례로, 다 해 본 뒤에는 섞어서
 function labPick(k) { const was = j => JUST.some(q => q.g === k && q.j === j) ? 1 : 0, n = LAB[k].v.length, r = P.cnt.k[k] || 0, l = range(n, i => i); return (r * ROUND < n ? range(ROUND, i => (r * ROUND + i) % n) : mix(l).sort((a, b) => was(a) - was(b)).slice(0, ROUND)).map(j => labQ(k, j)); }
 const STEP3 = ['어떻게 될까?', '해 보기', '왜 그럴까?'], tagless = s => s.replace(/<[^>]+>/g, '');
 function labBody(q) {
   const L = LAB[q.g], v = q.v, ai = q.opts.indexOf(q.ans), todo = v.m === 'all' ? q.opts.length - q.seen.length : 0, go = v.b || L.b;
   const msg = q.ph === 1 && !q.busy ? `<div class="pan lmm" aria-live="polite">${v.r[q.now]}${todo ? `<small>${todo > 1 ? '다른 것도' : '나머지도'} 해 봐요</small>` : '<small>다른 것으로 해 봐요</small>'}</div>` : '';
-  const ops = `<div class="lop n${q.opts.length}${v.o[0][1] ? ' pi' : ''}">${v.o.map(([t, p], i) => `<button data-act="l-pick" data-i="${i}" class="${(q.ph ? q.now : q.pick) === i ? 'on' : ''}${q.seen.includes(i) ? ' sn' : ''}" ${q.busy ? 'disabled' : ''} aria-pressed="${(q.ph ? q.now : q.pick) === i}">${lOpt(p)}<b>${t}</b></button>`).join('')}</div>`;
+  const ops = `<div class="lop n${q.opts.length}${v.o[0][1] ? ' pi' : ''}">${q.od.map(i => [v.o[i], i]).map(([[t, p], i]) => `<button data-act="l-pick" data-i="${i}" class="${(q.ph ? q.now : q.pick) === i ? 'on' : ''}${q.seen.includes(i) ? ' sn' : ''}" ${q.busy ? 'disabled' : ''} aria-pressed="${(q.ph ? q.now : q.pick) === i}">${lOpt(p)}<b>${t}</b></button>`).join('')}</div>`;
   const right = q.ph < 2 ? `${askB(v.a)}${ops}${q.ph ? msg : `<button class="next" data-act="l-go" ${q.pick < 0 ? 'data-off="1"' : ''}>${q.pick < 0 ? '먼저 하나를 골라요' : go}</button>`}` : `${askB(v.r[v.m === 'see' ? 0 : ai])}<div class="pan lmm mine">${q.hit ? `내 생각이 맞았어요! <b>${q.ans}</b>` : `내 생각은 <b>${q.opts[q.pick]}</b>, 해 보니 <b>${q.ans}</b>!`}</div><div class="pan aftp"><p class="why"><b>왜 그럴까?</b><br>${sent(v.y)}${srcOf(q.id)}</p></div>${L.warn ? `<p class="lwn">${L.warn}</p>` : ''}${nextBtn()}`;
   return `<div class="stp" role="img" aria-label="${STEP3[q.ph]}">${STEP3.map((t, i) => `<span class="${i === q.ph ? 'on' : i < q.ph ? 'dn' : ''}">${t}</span>`).join('')}</div><div class="stage ${skyC(WD[q.id].st)} lst${q.busy ? '' : ' still'}">${L.s(q, v.m === 'see' && q.ph === 2 ? 0 : q.ph === 2 ? ai : q.now)}</div><div class="rgt">${right}</div>`;
 }
